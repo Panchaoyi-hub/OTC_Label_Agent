@@ -1,0 +1,91 @@
+{
+  "spl_product_data_elements": [
+    "Gold Bond Medicated Anti-Itch Pramoxine Hydrochloride, Menthol PRAMOXINE HYDROCHLORIDE PRAMOXINE MENTHOL MENTHOL WATER GLYCERIN DIMETHICONE CETYL ALCOHOL PETROLATUM DISTEARYLDIMONIUM CHLORIDE ALOE VERA LEAF GLYCERYL MONOSTEARATE STEARYL ALCOHOL CETOSTEARYL ALCOHOL BEHENTRIMONIUM METHOSULFATE STEARETH-21 PROPYLENE GLYCOL POLYSORBATE 60 STEARAMIDOPROPYL PG-DIMONIUM CHLORIDE PHOSPHATE DIAZOLIDINYL UREA BUTYLENE GLYCOL .ALPHA.-TOCOPHEROL ACETATE POTASSIUM HYDROXIDE METHYLPARABEN PANTHENOL DIETHYLENE GLYCOL MONOETHYL ETHER EDETIC ACID OAT"
+  ],
+  "spl_unclassified_section": [
+    ""
+  ],
+  "active_ingredient": [
+    "Active ingredients Menthol 0.5% Pramoxine hydrochloride 1%"
+  ],
+  "purpose": [
+    "Purpose Anti-itch Anti-itch"
+  ],
+  "indications_and_usage": [
+    "Use for temporary relief of pain and itching associated with: ■ minor burns ■ sunburn ■ minor cuts ■ scrapes ■ insect bites ■ minor skin irritations"
+  ],
+  "warnings": [
+    "Warnings For external use only When using this product ■ avoid contact with eyes Stop use and ask a doctor if ■ condition worsens ■ symptoms persist for more than 7 days or clear up and occur again within a few days Keep out of reach of children. If swallowed, get medical help or contact a Poison Control Center immediately."
+  ],
+  "when_using": [
+    "When using this product ■ avoid contact with eyes"
+  ],
+  "stop_use": [
+    "Stop use and ask a doctor if ■ condition worsens ■ symptoms persist for more than 7 days or clear up and occur again within a few days"
+  ],
+  "keep_out_of_reach_of_children": [
+    "Keep out of reach of children. If swallowed, get medical help or contact a Poison Control Center immediately."
+  ],
+  "dosage_and_administration": [
+    "Directions adults and children 2 years of age and older : apply freely to affected area not more than 3 to 4 times daily children under 2 years of age : consult a doctor"
+  ],
+  "inactive_ingredient": [
+    "Inactive ingredients water, glycerin, dimethicone, cetyl alcohol, petrolatum, distearyldimonium chloride, aloe barbadensis leaf juice, glyceryl stearate, stearyl alcohol, cetearyl alcohol, behentrimonium methosulfate, steareth-21, propylene glycol, polysorbate 60, stearamidopropyl PG-dimonium chloride phosphate, diazolidinyl urea, butylene glycol, tocopheryl acetate, potassium hydroxide, methylparaben, panthenol, ethoxydiglycol, EDTA, avena sativa (oat) kernel extract"
+  ],
+  "package_label_principal_display_panel": [
+    "PRINCIPAL DISPLAY PANEL GOLD BOND ANTI-ITCH LOTION Net wt 5.5 oz (155 g) GOLD BOND ANTI-ITCH LOTION Net wt 5.5 oz (155 g) GOLD BOND ANTI-ITCH LOTION Net wt 5.5 oz (155 g)"
+  ],
+  "set_id": "4a2bd277-47dd-4ae6-9b4b-e0ae9aad226b",
+  "id": "40fadefc-707b-4832-8aa6-00d76ac68cbd",
+  "effective_time": "20251205",
+  "version": "1",
+  "openfda": {
+    "application_number": [
+      "M017"
+    ],
+    "brand_name": [
+      "Gold Bond Medicated Anti-Itch"
+    ],
+    "generic_name": [
+      "PRAMOXINE HYDROCHLORIDE, MENTHOL"
+    ],
+    "manufacturer_name": [
+      "Gold Bond Co LLC"
+    ],
+    "product_ndc": [
+      "84714-0507"
+    ],
+    "product_type": [
+      "HUMAN OTC DRUG"
+    ],
+    "route": [
+      "TOPICAL"
+    ],
+    "substance_name": [
+      "PRAMOXINE HYDROCHLORIDE",
+      "MENTHOL"
+    ],
+    "rxcui": [
+      "1293905"
+    ],
+    "spl_id": [
+      "40fadefc-707b-4832-8aa6-00d76ac68cbd"
+    ],
+    "spl_set_id": [
+      "4a2bd277-47dd-4ae6-9b4b-e0ae9aad226b"
+    ],
+    "package_ndc": [
+      "84714-0507-0"
+    ],
+    "is_original_packager": [
+      true
+    ],
+    "upc": [
+      "0041167050606"
+    ],
+    "unii": [
+      "88AYB867L5",
+      "L7T10EIP3A"
+    ]
+  }
+}

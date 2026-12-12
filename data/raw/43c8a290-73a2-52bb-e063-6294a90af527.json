@@ -1,0 +1,103 @@
+{
+  "spl_product_data_elements": [
+    "Benadryl Allergy DIPHENHYDRAMINE HYDROCHLORIDE CARNAUBA WAX CROSCARMELLOSE SODIUM D&C RED NO. 27 ALUMINUM LAKE ANHYDROUS DIBASIC CALCIUM PHOSPHATE MAGNESIUM STEARATE MICROCRYSTALLINE CELLULOSE POLYETHYLENE GLYCOL, UNSPECIFIED POLYSORBATE 80 TITANIUM DIOXIDE DIPHENHYDRAMINE HYDROCHLORIDE DIPHENHYDRAMINE B;WL;25"
+  ],
+  "spl_unclassified_section": [
+    "Drug Facts",
+    "Other information each tablet contains: calcium 15 mg store between 20-25°C (68-77°F). Protect from light. do not use if pouch is torn or damaged"
+  ],
+  "active_ingredient": [
+    "Active ingredient (in each tablet) Diphenhydramine HCl - 25 mg Purpose Antihistamine"
+  ],
+  "purpose": [
+    "Purpose Antihistamine"
+  ],
+  "indications_and_usage": [
+    "Uses temporarily relieves these symptoms due to hay fever or other upper respiratory allergies: runny nose sneezing itchy, watery eyes itching of the nose or throat temporarily relieves these symptoms due to the common cold: runny nose sneezing"
+  ],
+  "warnings": [
+    "Warnings Do not use to make a child sleepy with any other product containing diphenhydramine, even one used on skin Ask a doctor before use if you have a breathing problem such as emphysema or chronic bronchitis glaucoma trouble urinating due to an enlarged prostate gland Ask a doctor or pharmacist before use if you are taking sedatives or tranquilizers When using this product marked drowsiness may occur avoid alcoholic drinks alcohol, sedatives, and tranquilizers may increase drowsiness be careful when driving a motor vehicle or operating machinery excitability may occur, especially in children If pregnant or breast-feeding, ask a health professional before use. Keep out of reach of children. In case of overdose, get medical help or contact a Poison Control Center right away. (1-800-222-1222)"
+  ],
+  "do_not_use": [
+    "Do not use to make a child sleepy with any other product containing diphenhydramine, even one used on skin"
+  ],
+  "ask_doctor": [
+    "Ask a doctor before use if you have a breathing problem such as emphysema or chronic bronchitis glaucoma trouble urinating due to an enlarged prostate gland"
+  ],
+  "ask_doctor_or_pharmacist": [
+    "Ask a doctor or pharmacist before use if you are taking sedatives or tranquilizers"
+  ],
+  "when_using": [
+    "When using this product marked drowsiness may occur avoid alcoholic drinks alcohol, sedatives, and tranquilizers may increase drowsiness be careful when driving a motor vehicle or operating machinery excitability may occur, especially in children"
+  ],
+  "pregnancy_or_breast_feeding": [
+    "If pregnant or breast-feeding, ask a health professional before use."
+  ],
+  "keep_out_of_reach_of_children": [
+    "Keep out of reach of children. In case of overdose, get medical help or contact a Poison Control Center right away. (1-800-222-1222)"
+  ],
+  "dosage_and_administration": [
+    "Directions take every 4 to 6 hours, or as directed by a doctor do not take more than 6 times in 24 hours adults and children 12 years and over 1 to 2 tablets children 6 to under 12 years 1 tablet children under 6 years do not use"
+  ],
+  "dosage_and_administration_table": [
+    "<table width=\"75%\" styleCode=\"Noautorules\"><col width=\"50%\" align=\"left\" valign=\"top\"/><col width=\"50%\" align=\"left\" valign=\"top\"/><tbody><tr styleCode=\"Botrule\"><td styleCode=\"Rrule Lrule Toprule\">adults and children 12 years and over</td><td styleCode=\"Toprule Rrule\">1 to 2 tablets</td></tr><tr styleCode=\"Botrule\"><td styleCode=\"Rrule Lrule\">children 6 to under 12 years</td><td styleCode=\"Rrule\">1 tablet</td></tr><tr><td styleCode=\"Rrule Botrule Lrule\">children under 6 years</td><td styleCode=\"Rrule Botrule\">do not use</td></tr></tbody></table>"
+  ],
+  "inactive_ingredient": [
+    "Inactive ingredients carnauba wax, croscarmellose sodium, D&C red no. 27 aluminum lake, dibasic calcium phosphate, hypromellose, magnesium stearate, microcrystalline cellulose, polyethylene glycol, polysorbate 80, titanium dioxide"
+  ],
+  "questions": [
+    "Questions or comments? call 1-877-717-2824 (toll-free) or 215-273-8755 (collect) Active ingredient made in Japan Distributed by: JOHNSON & JOHNSON CONSUMER INC. McNeil Consumer Healthcare Division Fort Washington, PA 19034 USA © J&JCI 2021 Repackaged & distributed by: RJ General 2024 Northwest Drive Cincinnati OH 45231"
+  ],
+  "package_label_principal_display_panel": [
+    "PRINCIPAL DISPLAY PANEL Benadryl ® ALLERGY ® EFFECTIVE ALLERGY RELIEF WHEN YOU NEED IT! ® Diphenhydramine HCl 25 mg | Antihistamine Sneezing Runny Nose Itchy, Watery Eyes Itchy Throat 30 PACKETS OF 2 TABLETS EACH Label"
+  ],
+  "set_id": "c46c01c0-29f4-400c-bef5-14b3eb944c51",
+  "id": "43c8a290-73a2-52bb-e063-6294a90af527",
+  "effective_time": "20251117",
+  "version": "4",
+  "openfda": {
+    "application_number": [
+      "M012"
+    ],
+    "brand_name": [
+      "Benadryl Allergy"
+    ],
+    "generic_name": [
+      "DIPHENHYDRAMINE HYDROCHLORIDE"
+    ],
+    "manufacturer_name": [
+      "R J General Corporation"
+    ],
+    "product_ndc": [
+      "70264-024"
+    ],
+    "product_type": [
+      "HUMAN OTC DRUG"
+    ],
+    "route": [
+      "ORAL"
+    ],
+    "substance_name": [
+      "DIPHENHYDRAMINE HYDROCHLORIDE"
+    ],
+    "rxcui": [
+      "1049630",
+      "1049632"
+    ],
+    "spl_id": [
+      "43c8a290-73a2-52bb-e063-6294a90af527"
+    ],
+    "spl_set_id": [
+      "c46c01c0-29f4-400c-bef5-14b3eb944c51"
+    ],
+    "package_ndc": [
+      "70264-024-01"
+    ],
+    "original_packager_product_ndc": [
+      "67414-226"
+    ],
+    "unii": [
+      "TC2D6JAD40"
+    ]
+  }
+}

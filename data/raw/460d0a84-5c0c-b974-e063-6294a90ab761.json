@@ -1,0 +1,109 @@
+{
+  "spl_product_data_elements": [
+    "Imodium A-D Loperamide Hydrochloride BUTYLATED HYDROXYANISOLE FD&C BLUE NO. 1 GELATIN, UNSPECIFIED GLYCERIN GLYCERYL MONOCAPRYLATE POLYOXYL 40 HYDROGENATED CASTOR OIL WATER LOPERAMIDE HYDROCHLORIDE LOPERAMIDE Light blue IMO"
+  ],
+  "spl_unclassified_section": [
+    "Drug Facts"
+  ],
+  "active_ingredient": [
+    "Active ingredient (in each capsule) Loperamide HCl 2 mg"
+  ],
+  "purpose": [
+    "Purpose Anti-diarrheal"
+  ],
+  "indications_and_usage": [
+    "Use controls symptoms of diarrhea, including Travelers' Diarrhea"
+  ],
+  "warnings": [
+    "Warnings Allergy alert: Do not use if you have ever had a rash or other allergic reaction to loperamide HCl Heart alert: Taking more than directed can cause serious heart problems or death Do not use if you have bloody or black stool in children under 12 years of age Ask a doctor before use if you have fever mucus in the stool a history of liver disease a history of abnormal heart rhythm Ask a doctor or pharmacist before use if you are taking a prescription drug. Loperamide may interact with certain prescription drugs. When using this product tiredness, drowsiness, or dizziness may occur. Be careful when driving or operating machinery. Stop use and ask a doctor if symptoms get worse diarrhea lasts for more than 2 days you get abdominal swelling or bulging. These may be signs of a serious condition. If pregnant or breast-feeding, ask a health professional before use. Keep out of reach of children. In case of overdose, get medical help or contact a Poison Control Center right away. Allergy alert Do not use if you have ever had a rash or other allergic reaction to loperamide HCl Heart alert Taking more than directed can cause serious heart problems or death Do not use if you have bloody or black stool in children under 12 years of age Ask a doctor before use if you have fever mucus in the stool a history of liver disease a history of abnormal heart rhythm Ask a doctor or pharmacist before use if you are taking a prescription drug. Loperamide may interact with certain prescription drugs. When using this product tiredness, drowsiness, or dizziness may occur. Be careful when driving or operating machinery. Stop use and ask a doctor if symptoms get worse diarrhea lasts for more than 2 days you get abdominal swelling or bulging. These may be signs of a serious condition. If pregnant or breast-feeding, ask a health professional before use. Keep out of reach of children. In case of overdose, get medical help or contact a Poison Control Center right away."
+  ],
+  "do_not_use": [
+    "Do not use if you have bloody or black stool in children under 12 years of age"
+  ],
+  "ask_doctor": [
+    "Ask a doctor before use if you have fever mucus in the stool a history of liver disease a history of abnormal heart rhythm"
+  ],
+  "ask_doctor_or_pharmacist": [
+    "Ask a doctor or pharmacist before use if you are taking a prescription drug. Loperamide may interact with certain prescription drugs."
+  ],
+  "when_using": [
+    "When using this product tiredness, drowsiness, or dizziness may occur. Be careful when driving or operating machinery."
+  ],
+  "stop_use": [
+    "Stop use and ask a doctor if symptoms get worse diarrhea lasts for more than 2 days you get abdominal swelling or bulging. These may be signs of a serious condition."
+  ],
+  "pregnancy_or_breast_feeding": [
+    "If pregnant or breast-feeding, ask a health professional before use."
+  ],
+  "keep_out_of_reach_of_children": [
+    "Keep out of reach of children. In case of overdose, get medical help or contact a Poison Control Center right away."
+  ],
+  "dosage_and_administration": [
+    "Directions drink plenty of clear fluids to help prevent dehydration caused by diarrhea not for use in children under 12 years of age adults and children 12 years and over: 2 softgels after the first loose stool; 1 softgel after each subsequent loose stool; but no more than 4 softgels in 24 hours"
+  ],
+  "storage_and_handling": [
+    "Other information store at 20°-25°C (68°-77°F). Protect from light. avoid excessive heat above 40°C (104°F) do not use if blister unit is torn or broken"
+  ],
+  "inactive_ingredient": [
+    "Inactive ingredients butylated hydroxyanisole, edible ink, FD&C blue no. 1, gelatin, glycerin, glyceryl caprylate, polyoxyl 40 hydrogenated castor oil, purified water"
+  ],
+  "questions": [
+    "Questions or comments? call 1-877-895-3665 (toll-free) or 215-273-8755 (collect)"
+  ],
+  "package_label_principal_display_panel": [
+    "PRINCIPAL DISPLAY PANEL NDC 50580-367-02 Imodium ® A-D Loperamide HCl, 2mg/Anti-Diarrheal Soft Gelatin Capsules Anti-Diarrheal Softgels Controls the symptoms of diarrhea Suitable for adults and children 12 years and over 24 Softgels* Actual Size *each liquid-filled capsule contains 2 mg loperamide HCl imodium-01"
+  ],
+  "set_id": "31bfcbb4-c58c-4edc-ac68-356a448b7507",
+  "id": "460d0a84-5c0c-b974-e063-6294a90ab761",
+  "effective_time": "20251222",
+  "version": "10",
+  "openfda": {
+    "application_number": [
+      "NDA021855"
+    ],
+    "brand_name": [
+      "Imodium A-D"
+    ],
+    "generic_name": [
+      "LOPERAMIDE HYDROCHLORIDE"
+    ],
+    "manufacturer_name": [
+      "Kenvue Brands LLC"
+    ],
+    "product_ndc": [
+      "50580-367"
+    ],
+    "product_type": [
+      "HUMAN OTC DRUG"
+    ],
+    "route": [
+      "ORAL"
+    ],
+    "substance_name": [
+      "LOPERAMIDE HYDROCHLORIDE"
+    ],
+    "rxcui": [
+      "978006",
+      "978009"
+    ],
+    "spl_id": [
+      "460d0a84-5c0c-b974-e063-6294a90ab761"
+    ],
+    "spl_set_id": [
+      "31bfcbb4-c58c-4edc-ac68-356a448b7507"
+    ],
+    "package_ndc": [
+      "50580-367-01",
+      "50580-367-02"
+    ],
+    "is_original_packager": [
+      true
+    ],
+    "upc": [
+      "0300450137241"
+    ],
+    "unii": [
+      "77TI35393C"
+    ]
+  }
+}

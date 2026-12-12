@@ -1,0 +1,91 @@
+{
+  "spl_product_data_elements": [
+    "Calamine Calamine, Zinc oxide FERRIC OXIDE RED FERRIC OXIDE RED ZINC OXIDE ZINC OXIDE BENTONITE CALCIUM HYDROXIDE GLYCERIN WATER"
+  ],
+  "active_ingredient": [
+    "Active ingredients Calamine 8% Zinc oxide 8%"
+  ],
+  "purpose": [
+    "Purpose Skin protectant"
+  ],
+  "indications_and_usage": [
+    "Use dries the oozing and weeping of poison:•i vy • oak • sumac"
+  ],
+  "warnings": [
+    "Warnings For external use only"
+  ],
+  "when_using": [
+    "When using this product Do not get into eyes"
+  ],
+  "stop_use": [
+    "Stop use and ask a doctor if condition worsens symptoms last more than 7 days or clear up and occur again within a few days"
+  ],
+  "keep_out_of_reach_of_children": [
+    "Keep out of reach of children. If swallowed, get medical help or contact a Poison Control Center right away."
+  ],
+  "dosage_and_administration": [
+    "Directions shake well before using apply as needed"
+  ],
+  "storage_and_handling": [
+    "Other information store at 59⁰ - 86⁰F"
+  ],
+  "inactive_ingredient": [
+    "Inactive ingredients bentonite magma, calcium hydroxide, glycerin, purified water"
+  ],
+  "adverse_reactions": [
+    "Adverse reaction Distributed by: Consumer Product Partners, LLC, St. Louis, MO 63114 1-888-593-0593"
+  ],
+  "package_label_principal_display_panel": [
+    "Principal Panel Display SWAN ® Calamine Lotion Calamine topical Suspension USP Skin Protectant Poison Ivy, Oak, Sumac Drying Lotion 6 FL OZ (177 mL) image description"
+  ],
+  "set_id": "c370ee1f-1887-44e8-8d47-8ffa3c270ff5",
+  "id": "5b85784d-fcef-31cf-e063-6294a90a42e7",
+  "effective_time": "20260915",
+  "version": "4",
+  "openfda": {
+    "application_number": [
+      "M016"
+    ],
+    "brand_name": [
+      "Calamine"
+    ],
+    "generic_name": [
+      "CALAMINE, ZINC OXIDE"
+    ],
+    "manufacturer_name": [
+      "Nice-Pak Products, LLC"
+    ],
+    "product_ndc": [
+      "11344-063"
+    ],
+    "product_type": [
+      "HUMAN OTC DRUG"
+    ],
+    "route": [
+      "TOPICAL"
+    ],
+    "substance_name": [
+      "FERRIC OXIDE RED",
+      "ZINC OXIDE"
+    ],
+    "rxcui": [
+      "617954"
+    ],
+    "spl_id": [
+      "5b85784d-fcef-31cf-e063-6294a90a42e7"
+    ],
+    "spl_set_id": [
+      "c370ee1f-1887-44e8-8d47-8ffa3c270ff5"
+    ],
+    "package_ndc": [
+      "11344-063-30"
+    ],
+    "is_original_packager": [
+      true
+    ],
+    "unii": [
+      "1K09F3G675",
+      "SOI2LOH54Z"
+    ]
+  }
+}

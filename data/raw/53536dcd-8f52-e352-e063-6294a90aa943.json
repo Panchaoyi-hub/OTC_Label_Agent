@@ -1,0 +1,109 @@
+{
+  "spl_product_data_elements": [
+    "TYLENOL Extra Strength acetaminophen CROSPOVIDONE, UNSPECIFIED STEARIC ACID TITANIUM DIOXIDE POVIDONE MAGNESIUM STEARATE SODIUM STARCH GLYCOLATE TYPE A ACETAMINOPHEN ACETAMINOPHEN PROPYLENE GLYCOL CARNAUBA WAX FD&C RED NO. 40 HYPROMELLOSE, UNSPECIFIED MICROCRYSTALLINE CELLULOSE with red print TYLENOL;500"
+  ],
+  "spl_unclassified_section": [
+    "Drug Facts"
+  ],
+  "active_ingredient": [
+    "Active ingredient (in each caplet) Acetaminophen 500 mg"
+  ],
+  "purpose": [
+    "Purpose Purpose Pain reliever/fever reducer"
+  ],
+  "indications_and_usage": [
+    "Uses ■ temporarily relieves minor aches and pains due to: - the common col - headache - backache - minor pain of arthritis - toothach - muscular aches - premenstrual and menstrual cramps ■ temporarily reduces fever"
+  ],
+  "warnings": [
+    "Warnings Liver warning This product contains acetaminophen.Severe liver damage may occur if you take ■ more than 4,000 mg of acetaminophen in 24 hours ■ with other drugs containing acetaminophen ■ 3 or more alcoholic drinks every day while using this product Allergy alert acetaminophen may cause severe skin reactions. Symptoms may include: ■ skin reddening ■ blisters ■ rash If a skin reaction occurs, stop use and seek medical help right away. ■ with any other drug containing acetaminophen (prescription or nonprescription). If you are not sure whether a drug contains acetaminophen, ask a doctor or pharmacist. ■ if you are allergic to acetaminophen or any of the inactive ingredients in this product Ask a doctor before use if you have liver disease Ask a doctor or pharmacist before use if you are taking the blood thinning drug warfarin Stop use and ask a doctor i f ■ pain gets worse or lasts more than 10 days ■ fever gets worse or lasts more than 3 days ■ new symptoms occur ■ redness or swelling is present These could be signs of a serious condition. If pregnant or breast-feeding, ask a health professional before use. Keep out of reach of children. Overdose warning In case of overdose, get medical help or contact a Poison Control Center right away. (1-800-222-1222) Quick medical attention is critical for adults as well as for children even if you do not notice any signs or symptoms."
+  ],
+  "do_not_use": [
+    "■ with any other drug containing acetaminophen (prescription or nonprescription). If you are not sure whether a drug contains acetaminophen, ask a doctor or pharmacist. ■ if you are allergic to acetaminophen or any of the inactive ingredients in this product"
+  ],
+  "ask_doctor": [
+    "Ask a doctor before use if you have liver disease"
+  ],
+  "ask_doctor_or_pharmacist": [
+    "Ask a doctor or pharmacist before use if you are taking the blood thinning drug warfarin"
+  ],
+  "stop_use": [
+    "Stop use and ask a doctor i f ■ pain gets worse or lasts more than 10 days ■ fever gets worse or lasts more than 3 days ■ new symptoms occur ■ redness or swelling is present These could be signs of a serious condition."
+  ],
+  "pregnancy_or_breast_feeding": [
+    "If pregnant or breast-feeding, ask a health professional before use."
+  ],
+  "keep_out_of_reach_of_children": [
+    "Keep out of reach of children."
+  ],
+  "dosage_and_administration": [
+    "Directions ■ do not take more than directed (see overdose warning) adults andchildren 12 years and over ■ take 2 caplets every 6 hours while symptoms last ■ do not take more than 6 caplets in 24 hours, unless directed by a doctor ■ do not use for more than 10 days unless directed by a doctor children under 12 years ask a doctor"
+  ],
+  "dosage_and_administration_table": [
+    "<table border=\"4\" width=\"100%\"><tbody><tr><td>adults andchildren   12 years and over </td><td>&#x25A0; take 2 caplets every 6 hours while symptoms last   &#x25A0; do not take more than 6 caplets in 24 hours, unless directed by a doctor   &#x25A0; do not use for more than 10 days unless directed by a doctor </td></tr><tr><td>children under 12 years</td><td>ask a doctor</td></tr></tbody></table>"
+  ],
+  "storage_and_handling": [
+    "Other information ■ store between 20-25°C (68-77°F) ■ do not use if carton is opened. Do not use if foil inner seal imprinted with “TYLENOL” is broken or missing"
+  ],
+  "inactive_ingredient": [
+    "Inactive ingredients carnauba wax, crospovidone, FD&C red no. 40, hypromellose, magnesium stearate, microcrystalline cellulose, povidone, pregelatinized starch, propylene glycol, sodium starch glycolate, stearic acid, titanium dioxide"
+  ],
+  "questions": [
+    "Questions or comments? call 1-877-895-3665 (toll-free) or 215-273-8755 (collect)"
+  ],
+  "package_label_principal_display_panel": [
+    "PRINICIPAL DISPALY PANEL NDC 50580-108-25 TYLENOL ® FOR ADULTS Acetaminophen Pain Reliever Fever Reducer Extra Strength Actual Size 225 Caplets 500 mg each tylenol-1.jpg"
+  ],
+  "set_id": "3f653262-b931-7d42-e063-6394a90adddd",
+  "id": "53536dcd-8f52-e352-e063-6294a90aa943",
+  "effective_time": "20260603",
+  "version": "3",
+  "openfda": {
+    "application_number": [
+      "M013"
+    ],
+    "brand_name": [
+      "TYLENOL Extra Strength"
+    ],
+    "generic_name": [
+      "ACETAMINOPHEN"
+    ],
+    "manufacturer_name": [
+      "Kenvue Brands LLC"
+    ],
+    "product_ndc": [
+      "50580-108"
+    ],
+    "product_type": [
+      "HUMAN OTC DRUG"
+    ],
+    "route": [
+      "ORAL"
+    ],
+    "substance_name": [
+      "ACETAMINOPHEN"
+    ],
+    "rxcui": [
+      "198440",
+      "209459"
+    ],
+    "spl_id": [
+      "53536dcd-8f52-e352-e063-6294a90aa943"
+    ],
+    "spl_set_id": [
+      "3f653262-b931-7d42-e063-6394a90adddd"
+    ],
+    "package_ndc": [
+      "50580-108-25",
+      "50580-108-20"
+    ],
+    "is_original_packager": [
+      true
+    ],
+    "upc": [
+      "0300450444271"
+    ],
+    "unii": [
+      "362O9ITL9D"
+    ]
+  }
+}

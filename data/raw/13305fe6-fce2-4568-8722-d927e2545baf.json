@@ -1,0 +1,87 @@
+{
+  "spl_product_data_elements": [
+    "Gas-X Extra Strength Simethicone DIMETHICONE, UNSPECIFIED DIMETHICONE TRIBASIC CALCIUM PHOSPHATE SILICON DIOXIDE CORN SYRUP D&C RED NO. 30 ALUMINUM LAKE D&C YELLOW NO. 10 ALUMINUM LAKE DEXTROSE, UNSPECIFIED FORM BUTTER MALTODEXTRIN MODIFIED CORN STARCH (1-OCTENYL SUCCINIC ANHYDRIDE) Gas;X;ES Peppermint Creme"
+  ],
+  "active_ingredient": [
+    "Active ingredient (in each tablet) Simethicone 125 mg"
+  ],
+  "purpose": [
+    "Purpose Antigas"
+  ],
+  "indications_and_usage": [
+    "Uses for the relief of • pressure, bloating, and fullness commonly referred to as gas"
+  ],
+  "warnings": [
+    "Warnings Keep out of reach of children."
+  ],
+  "keep_out_of_reach_of_children": [
+    "Keep out of reach of children."
+  ],
+  "dosage_and_administration": [
+    "Directions • adults and children 12 years and older: chew 1 or 2 tablets as needed after meals and at bedtime. Chew or crush tablets completely before swallowing. • do not exceed 4 tablets in 24 hours except under the advice and supervision of a physician"
+  ],
+  "spl_unclassified_section": [
+    "Other information • each chewable tablet contains: calcium 45 mg • store at controlled room temperature 20-25°C (68-77°F) • protect from moisture",
+    "Generic Section Gas-X Extra Strength Tablets offer fast, effective relief of pressure and bloating that antacids can’t provide. They are specially formulated with simethicone, the antigas medicine doctors recommend most for pressure, bloating or discomfort referred to as gas. READ ALL PRODUCT INFORMATION BEFORE USING. KEEP CARTON FOR IMPORTANT INFORMATION. TAMPER EVIDENT FEATURE: Gas-X tablets are sealed in blister backets. Use only if the individual seal is unbroken. Gas-X Extra Strength Peppermint Crème chewable tablets have a pleasantly smooth, creamy mint flavor. Chewable tablets are also available in a great tasting Cherry Creme flavor."
+  ],
+  "inactive_ingredient": [
+    "Inactive ingredients calcium phosphate tribasic, colloidal silicon dioxide, corn syrup solids, D&C red no. 30 aluminum lake, D&C yellow no. 10 aluminum lake, dextrose, flavors, lipolyzed butteroil, maltodextrin, modified corn starch"
+  ],
+  "questions": [
+    "Questions or comments? 1-855-328-5204"
+  ],
+  "package_label_principal_display_panel": [
+    "Principal Display Panel #1 DOCTOR RECOMMENDED BRAND GAS-X SIMETHICONE 125 mg / ANTIGAS RELIEVES GAS FAST PRESSURE – BLOATING – DISCOMFORT EXTRA STRENGTH PEPPERMINT CREME 18 Chewable Tablets Gas-X ES Peppermint 18 ct"
+  ],
+  "set_id": "f553374b-c20e-4c92-a8c0-cef0aeda8d1c",
+  "id": "13305fe6-fce2-4568-8722-d927e2545baf",
+  "effective_time": "20250226",
+  "version": "9",
+  "openfda": {
+    "application_number": [
+      "M002"
+    ],
+    "brand_name": [
+      "Gas-X Extra Strength"
+    ],
+    "generic_name": [
+      "SIMETHICONE"
+    ],
+    "manufacturer_name": [
+      "Haleon US Holdings LLC"
+    ],
+    "product_ndc": [
+      "0067-0129"
+    ],
+    "product_type": [
+      "HUMAN OTC DRUG"
+    ],
+    "route": [
+      "ORAL"
+    ],
+    "substance_name": [
+      "DIMETHICONE, UNSPECIFIED"
+    ],
+    "rxcui": [
+      "210295",
+      "314221"
+    ],
+    "spl_id": [
+      "13305fe6-fce2-4568-8722-d927e2545baf"
+    ],
+    "spl_set_id": [
+      "f553374b-c20e-4c92-a8c0-cef0aeda8d1c"
+    ],
+    "package_ndc": [
+      "0067-0129-48",
+      "0067-0129-18",
+      "0067-0129-27"
+    ],
+    "is_original_packager": [
+      true
+    ],
+    "unii": [
+      "92RU3N3Y1O"
+    ]
+  }
+}

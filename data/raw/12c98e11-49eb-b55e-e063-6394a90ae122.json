@@ -1,0 +1,90 @@
+{
+  "spl_product_data_elements": [
+    "Tums Regular Strength calcium carbonate POWDERED CELLULOSE DEXTROSE, UNSPECIFIED FORM MALTODEXTRIN MINERAL OIL POLYETHYLENE GLYCOL, UNSPECIFIED TALC CALCIUM CARBONATE CALCIUM CATION CARBONATE ION TUMS"
+  ],
+  "active_ingredient": [
+    "Active ingredient (per tablet) Calcium Carbonate USP 500mg"
+  ],
+  "purpose": [
+    "Purpose Antacid"
+  ],
+  "indications_and_usage": [
+    "Uses relieves heartburn acid indigestion sour stomach upset stomach associated with these symptoms"
+  ],
+  "warnings": [
+    "Warnings Ask a doctor or pharmacist before use if you are presently taking a prescription drug. Antacids may interact with certain prescription drugs. When using this product do not take more than 15 tablets in 24 hours if pregnant do not take more than 10 tablets in 24 hours do not use the maximum dosage for more than 2 weeks except under the advice and supervision of a doctor Keep out of reach of children. Click here to enter Precautions"
+  ],
+  "ask_doctor_or_pharmacist": [
+    "Ask a doctor or pharmacist before use if you are presently taking a prescription drug. Antacids may interact with certain prescription drugs."
+  ],
+  "when_using": [
+    "When using this product do not take more than 15 tablets in 24 hours if pregnant do not take more than 10 tablets in 24 hours do not use the maximum dosage for more than 2 weeks except under the advice and supervision of a doctor"
+  ],
+  "keep_out_of_reach_of_children": [
+    "Keep out of reach of children. Click here to enter Precautions"
+  ],
+  "dosage_and_administration": [
+    "Directions adults and children 12 years of age and over: chew 2-4 tablets as symptoms occur, or as directed by a doctor do not take for symptoms that persist for more than 2 weeks unless advised by a doctor"
+  ],
+  "spl_unclassified_section": [
+    "Other information each chewable tablet contains: elemental calcium 200 mg do not store above 25°C (77°F)"
+  ],
+  "inactive_ingredient": [
+    "Inactive ingredients cellulose, dextrose, flavor, maltodextrin, mineral oil, polyethylene glycol, talc"
+  ],
+  "questions": [
+    "Questions? 1-800-897-7535"
+  ],
+  "package_label_principal_display_panel": [
+    "Principal Display Panel NDC 0135-0611-01 TUMS ® ANTACID CALCIUM CARBONATE GOES TO WORK IN SECONDS! Mint REGULARE STRENGTH 500 150 CHEWABLE TABLETS PAREVE Safety sealed – Do not use if printed inner seal beneath cap is missing or broken. Trademarks are owned by or licensed to the GSK group of companies. Dist. by: GSK Consumer Healthcare Warren, NJ 07059 ©2014 GSK or its licensor Front Label: 105436XA Back Label: 105437XA Tums Regular Mint 150 ct front label"
+  ],
+  "set_id": "ac80f627-3f51-425b-8c75-e07363048b00",
+  "id": "12c98e11-49eb-b55e-e063-6394a90ae122",
+  "effective_time": "20240303",
+  "version": "5",
+  "openfda": {
+    "application_number": [
+      "M001"
+    ],
+    "brand_name": [
+      "Tums Regular Strength"
+    ],
+    "generic_name": [
+      "CALCIUM CARBONATE"
+    ],
+    "manufacturer_name": [
+      "Haleon US Holdings LLC"
+    ],
+    "product_ndc": [
+      "0135-0611"
+    ],
+    "product_type": [
+      "HUMAN OTC DRUG"
+    ],
+    "route": [
+      "ORAL"
+    ],
+    "substance_name": [
+      "CALCIUM CARBONATE"
+    ],
+    "rxcui": [
+      "210117",
+      "308907"
+    ],
+    "spl_id": [
+      "12c98e11-49eb-b55e-e063-6394a90ae122"
+    ],
+    "spl_set_id": [
+      "ac80f627-3f51-425b-8c75-e07363048b00"
+    ],
+    "package_ndc": [
+      "0135-0611-01"
+    ],
+    "is_original_packager": [
+      true
+    ],
+    "unii": [
+      "H0G9379FGK"
+    ]
+  }
+}

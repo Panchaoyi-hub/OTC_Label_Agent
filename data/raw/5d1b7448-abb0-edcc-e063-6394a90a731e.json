@@ -1,0 +1,121 @@
+{
+  "spl_product_data_elements": [
+    "Pepto Bismol Bismuth subsalicylate BISMUTH SUBSALICYLATE BISMUTH CATION SALICYLIC ACID FD&C BLUE NO. 2 ALUMINUM LAKE PROPYLENE GLYCOL SORBIC ACID SORBITOL ICODEXTRIN ACACIA CALCIUM CARBONATE HYDROGENATED COCONUT OIL CARNAUBA WAX WHITE WAX ANHYDROUS CITRIC ACID STARCH, CORN MALTODEXTRIN POTASSIUM HYDROXIDE CORN SYRUP SHELLAC SODIUM BENZOATE LECITHIN, SOYBEAN TITANIUM DIOXIDE SUCROSE CARMINIC ACID WATER MEDIUM-CHAIN TRIGLYCERIDES PB"
+  ],
+  "spl_unclassified_section": [
+    "Drug Facts",
+    "Allergy alert: Contains salicylate. Do not take if you are allergic to salicylates (including aspirin) taking other salicylate products",
+    "TAMPER EVIDENT: DO NOT USE IF PRINTED SEAL UNDER CAP IS MISSING OR DAMAGED.",
+    "DIST. BY PROCTER & GAMBLE, CINCINNATI, OH 45202"
+  ],
+  "active_ingredient": [
+    "Active ingredient (in each chewable tablet) Bismuth subsalicylate 262 mg"
+  ],
+  "purpose": [
+    "Purpose Upset stomach reliever and antidiarrheal"
+  ],
+  "indications_and_usage": [
+    "Uses relieves travelers' diarrhea diarrhea upset stomach due to overindulgence in food and drink, including: heartburn indigestion nausea gas belching fullness"
+  ],
+  "warnings": [
+    "Warnings Reye's syndrome: Children and teenagers who have or are recovering from chicken pox or flu-like symptoms should not use this product. When using this product, if changes in behavior with nausea and vomiting occur, consult a doctor because these symptoms could be an early sign of Reye's syndrome, a rare but serious illness."
+  ],
+  "do_not_use": [
+    "Do not use if you have an ulcer a bleeding problem bloody or black stool"
+  ],
+  "ask_doctor": [
+    "Ask a doctor before use if you have fever mucus in the stool"
+  ],
+  "ask_doctor_or_pharmacist": [
+    "Ask a doctor or pharmacist before use if you are taking any drug for anticoagulation (thinning the blood) diabetes gout arthritis"
+  ],
+  "when_using": [
+    "When using this product a temporary, but harmless, darkening of the stool and/or tongue may occur"
+  ],
+  "stop_use": [
+    "Stop use and ask a doctor if symptoms get worse or last more than 2 days ringing in the ears or loss of hearing occurs diarrhea lasts more than 2 days"
+  ],
+  "pregnancy_or_breast_feeding": [
+    "If pregnant or breast feeding, ask a health professional before use."
+  ],
+  "keep_out_of_reach_of_children": [
+    "Keep out of reach of children."
+  ],
+  "overdosage": [
+    "In case of overdose, get medical help or contact a Poison Control Center right away."
+  ],
+  "dosage_and_administration": [
+    "Directions fully chew before swallowing adults and children 12 years and over: 2 chewable tablets every ½ hour or 4 chewable tablets every hour as needed for diarrhea 2 chewable tablets every ½ hour to 1 hour as needed for overindulgence (upset stomach, heartburn, indigestion, nausea) do not exceed 8 doses (16 chewable tablets) in 24 hours use until diarrhea stops but not more than 2 days children under 12 years: ask a doctor drink plenty of clear fluids to help prevent dehydration caused by diarrhea"
+  ],
+  "storage_and_handling": [
+    "Other information each chewable tablet contains: calcium 50 mg • salicylate 117 mg low sodium Store at no greater than 25°C. Avoid excessive heat (over 40°C.)"
+  ],
+  "inactive_ingredient": [
+    "Inactive ingredients acacia, anhydrous citric acid, calcium carbonate, caprylic/capric triglyceride, carmine, carnauba wax, corn starch, corn syrup, dextrin, FD&C Blue No. 2 Aluminum Lake, flavors, hydrogenated coconut oil, maltodextrin, potassium hydroxide, propylene glycol, shellac, sodium benzoate, sorbic acid, sorbitol, soy lecithin, sucrose, titanium dioxide, water, white wax"
+  ],
+  "questions": [
+    "Questions? 1-800-717-3786"
+  ],
+  "package_label_principal_display_panel": [
+    "PRINCIPAL DISPLAY PANEL - 70 Chewable Tablets Pepto Bismol Bismuth Subsalicylate - Upset Stomach Reliever/ Antidiarrheal CHEWS BERRY MINT FLAVORED NAUSEA HEARTBURN INDIGESTION UPSET STOMACH DIARRHEA 70 CHEWABLE TABLETS 321"
+  ],
+  "set_id": "252b143f-eee8-f407-e063-6394a90a0a08",
+  "id": "5d1b7448-abb0-edcc-e063-6394a90a731e",
+  "effective_time": "20261005",
+  "version": "5",
+  "openfda": {
+    "application_number": [
+      "M008"
+    ],
+    "brand_name": [
+      "Pepto Bismol"
+    ],
+    "generic_name": [
+      "BISMUTH SUBSALICYLATE"
+    ],
+    "manufacturer_name": [
+      "The Procter & Gamble Manufacturing Company"
+    ],
+    "product_ndc": [
+      "84126-321"
+    ],
+    "product_type": [
+      "HUMAN OTC DRUG"
+    ],
+    "route": [
+      "ORAL"
+    ],
+    "substance_name": [
+      "BISMUTH SUBSALICYLATE"
+    ],
+    "rxcui": [
+      "211151",
+      "308761"
+    ],
+    "spl_id": [
+      "5d1b7448-abb0-edcc-e063-6394a90a731e"
+    ],
+    "spl_set_id": [
+      "252b143f-eee8-f407-e063-6394a90a0a08"
+    ],
+    "package_ndc": [
+      "84126-321-70"
+    ],
+    "is_original_packager": [
+      true
+    ],
+    "nui": [
+      "M0002611",
+      "N0000180183"
+    ],
+    "pharm_class_cs": [
+      "Bismuth [CS]"
+    ],
+    "pharm_class_epc": [
+      "Bismuth [EPC]"
+    ],
+    "unii": [
+      "62TEY51RR1"
+    ]
+  }
+}

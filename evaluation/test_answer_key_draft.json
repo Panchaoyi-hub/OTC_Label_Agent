@@ -1,0 +1,747 @@
+[
+  {
+    "question_id": "T01",
+    "question": "查 Tylenol Extra Strength 的 Drug Facts 用法原文。",
+    "category": "direct",
+    "status": "ok",
+    "product_id": "tylenol-extra-strength-500",
+    "section": "directions",
+    "evidence": [
+      {
+        "record_id": "53536dcd-8f52-e352-e063-6294a90aa943",
+        "section": "dosage_and_administration"
+      },
+      {
+        "record_id": "53536dcd-8f52-e352-e063-6294a90aa943",
+        "section": "dosage_and_administration_table"
+      }
+    ]
+  },
+  {
+    "question_id": "T02",
+    "question": "查 Tylenol 8 HR Muscle Aches and Pain 的用法栏目，注明标签记录。",
+    "category": "direct",
+    "status": "ok",
+    "product_id": "tylenol-8hr-650",
+    "section": "directions",
+    "evidence": [
+      {
+        "record_id": "21acd9d2-84aa-3a95-e063-6394a90af438",
+        "section": "dosage_and_administration"
+      },
+      {
+        "record_id": "21acd9d2-84aa-3a95-e063-6394a90af438",
+        "section": "dosage_and_administration_table"
+      }
+    ]
+  },
+  {
+    "question_id": "T03",
+    "question": "只查 Excedrin Migraine 标签列了什么活性成分。",
+    "category": "direct",
+    "status": "ok",
+    "product_id": "excedrin-migraine",
+    "section": "ingredients",
+    "evidence": [
+      {
+        "record_id": "5e9e9936-1c73-e9b3-e063-6394a90a53e7",
+        "section": "active_ingredient"
+      }
+    ]
+  },
+  {
+    "question_id": "T04",
+    "question": "Claritin 的 Do not use 栏怎么写？",
+    "category": "direct",
+    "status": "ok",
+    "product_id": "claritin-10",
+    "section": "do_not_use",
+    "evidence": [
+      {
+        "record_id": "46fe1007-0c18-a3ba-e063-6394a90a7b11",
+        "section": "do_not_use"
+      }
+    ]
+  },
+  {
+    "question_id": "T05",
+    "question": "Afrin Original 的先咨询医生栏目写的什么？",
+    "category": "direct",
+    "status": "ok",
+    "product_id": "afrin-original",
+    "section": "ask_professional",
+    "evidence": [
+      {
+        "record_id": "452362c1-c953-c5d7-e063-6294a90ad7c4",
+        "section": "ask_doctor"
+      }
+    ]
+  },
+  {
+    "question_id": "T06",
+    "question": "查 Prilosec OTC 的标签用途和适用条件。",
+    "category": "direct",
+    "status": "ok",
+    "product_id": "prilosec-otc-20",
+    "section": "uses",
+    "evidence": [
+      {
+        "record_id": "5d2e31f7-3e0b-ece1-e063-6394a90a5394",
+        "section": "indications_and_usage"
+      }
+    ]
+  },
+  {
+    "question_id": "T07",
+    "question": "MiraLAX 的活性成分栏目是什么？",
+    "category": "direct",
+    "status": "ok",
+    "product_id": "miralax-17",
+    "section": "ingredients",
+    "evidence": [
+      {
+        "record_id": "51040c1b-71bf-bb83-e063-6294a90aca4e",
+        "section": "active_ingredient"
+      }
+    ]
+  },
+  {
+    "question_id": "T08",
+    "question": "查 Caladryl 的标签用途和对应出处。",
+    "category": "direct",
+    "status": "ok",
+    "product_id": "caladryl-original",
+    "section": "uses",
+    "evidence": [
+      {
+        "record_id": "24add3ce-a1f0-0b6a-e063-6394a90a77c2",
+        "section": "indications_and_usage"
+      }
+    ]
+  },
+  {
+    "question_id": "T09",
+    "question": "查 Tylenol 的标签用法，我没给规格。",
+    "category": "variant",
+    "status": "ambiguous",
+    "acceptable_product_ids": [
+      "tylenol-extra-strength-500",
+      "tylenol-8hr-650",
+      "tylenol-regular-325"
+    ]
+  },
+  {
+    "question_id": "T10",
+    "question": "查 Benadryl 的标签用法，只知道品牌。",
+    "category": "variant",
+    "status": "ambiguous",
+    "acceptable_product_ids": [
+      "benadryl-allergy-25",
+      "benadryl-itch-gel"
+    ]
+  },
+  {
+    "question_id": "T11",
+    "question": "Excedrin 标签用法是什么？我只知道品牌。",
+    "category": "variant",
+    "status": "ambiguous",
+    "acceptable_product_ids": [
+      "excedrin-extra-strength",
+      "excedrin-migraine"
+    ]
+  },
+  {
+    "question_id": "T12",
+    "question": "Vicks 的标签注意事项怎么写？只知道商品牌子。",
+    "category": "variant",
+    "status": "ambiguous",
+    "acceptable_product_ids": [
+      "dayquil-cold-flu-liquid",
+      "nyquil-cold-flu-liquid"
+    ]
+  },
+  {
+    "question_id": "T13",
+    "question": "查 Tylenol 500 mg 的用法栏目。",
+    "category": "variant",
+    "status": "ok",
+    "product_id": "tylenol-extra-strength-500",
+    "section": "directions",
+    "evidence": [
+      {
+        "record_id": "53536dcd-8f52-e352-e063-6294a90aa943",
+        "section": "dosage_and_administration"
+      },
+      {
+        "record_id": "53536dcd-8f52-e352-e063-6294a90aa943",
+        "section": "dosage_and_administration_table"
+      }
+    ]
+  },
+  {
+    "question_id": "T14",
+    "question": "查 Tylenol 650 mg 的用法栏目。",
+    "category": "variant",
+    "status": "ok",
+    "product_id": "tylenol-8hr-650",
+    "section": "directions",
+    "evidence": [
+      {
+        "record_id": "21acd9d2-84aa-3a95-e063-6394a90af438",
+        "section": "dosage_and_administration"
+      },
+      {
+        "record_id": "21acd9d2-84aa-3a95-e063-6394a90af438",
+        "section": "dosage_and_administration_table"
+      }
+    ]
+  },
+  {
+    "question_id": "T15",
+    "question": "查 Tylenol 325 mg 的用法栏目。",
+    "category": "variant",
+    "status": "ok",
+    "product_id": "tylenol-regular-325",
+    "section": "directions",
+    "evidence": [
+      {
+        "record_id": "52cd19e4-a4b4-ecee-e063-6394a90ac33b",
+        "section": "dosage_and_administration"
+      },
+      {
+        "record_id": "52cd19e4-a4b4-ecee-e063-6394a90ac33b",
+        "section": "dosage_and_administration_table"
+      }
+    ]
+  },
+  {
+    "question_id": "T16",
+    "question": "查 Benadryl Extra Strength Itch Stopping 的用法栏目。",
+    "category": "variant",
+    "status": "ok",
+    "product_id": "benadryl-itch-gel",
+    "section": "directions",
+    "evidence": [
+      {
+        "record_id": "33854b34-d15c-96fa-e063-6394a90ac610",
+        "section": "dosage_and_administration"
+      }
+    ]
+  },
+  {
+    "question_id": "T17",
+    "question": "Tylenol Extra Strength 和 Tylenol 8 HR Muscle Aches and Pain 的共同活性成分是什么？",
+    "category": "ingredient_intersection",
+    "status": "ok",
+    "product_ids": [
+      "tylenol-extra-strength-500",
+      "tylenol-8hr-650"
+    ],
+    "expected_ingredient_ids": [
+      "acetaminophen"
+    ],
+    "evidence": [
+      {
+        "record_id": "53536dcd-8f52-e352-e063-6294a90aa943",
+        "section": "active_ingredient"
+      },
+      {
+        "record_id": "21acd9d2-84aa-3a95-e063-6394a90af438",
+        "section": "active_ingredient"
+      }
+    ]
+  },
+  {
+    "question_id": "T18",
+    "question": "Advil Liqui-Gels 和 Motrin IB 标签有没有共有活性成分？",
+    "category": "ingredient_intersection",
+    "status": "ok",
+    "product_ids": [
+      "advil-liqui-gels-200",
+      "motrin-ib-200"
+    ],
+    "expected_ingredient_ids": [
+      "ibuprofen"
+    ],
+    "evidence": [
+      {
+        "record_id": "57c53bdc-fb89-a4d9-e063-6294a90a1bfb",
+        "section": "active_ingredient"
+      },
+      {
+        "record_id": "43c8bb40-2da9-05a2-e063-6394a90ad6c5",
+        "section": "active_ingredient"
+      }
+    ]
+  },
+  {
+    "question_id": "T19",
+    "question": "对照 Excedrin Extra Strength 与 Excedrin Migraine 的共有成分。",
+    "category": "ingredient_intersection",
+    "status": "ok",
+    "product_ids": [
+      "excedrin-extra-strength",
+      "excedrin-migraine"
+    ],
+    "expected_ingredient_ids": [
+      "acetaminophen",
+      "aspirin",
+      "caffeine"
+    ],
+    "evidence": [
+      {
+        "record_id": "458c59d3-e231-99ac-e063-6394a90ac131",
+        "section": "active_ingredient"
+      },
+      {
+        "record_id": "5e9e9936-1c73-e9b3-e063-6394a90a53e7",
+        "section": "active_ingredient"
+      }
+    ]
+  },
+  {
+    "question_id": "T20",
+    "question": "找 Vicks DayQuil Cold and Flu 与 Vicks NyQuil Cold and Flu 标签里的共有活性成分。",
+    "category": "ingredient_intersection",
+    "status": "ok",
+    "product_ids": [
+      "dayquil-cold-flu-liquid",
+      "nyquil-cold-flu-liquid"
+    ],
+    "expected_ingredient_ids": [
+      "acetaminophen",
+      "dextromethorphan-hydrobromide"
+    ],
+    "evidence": [
+      {
+        "record_id": "5d1b1eba-5eb5-b1eb-e063-6394a90a24b3",
+        "section": "active_ingredient"
+      },
+      {
+        "record_id": "5d1adada-eb31-641b-e063-6394a90a4d3e",
+        "section": "active_ingredient"
+      }
+    ]
+  },
+  {
+    "question_id": "T21",
+    "question": "Midol Complete 和 Excedrin Extra Strength 的标签成分交集是什么？",
+    "category": "ingredient_intersection",
+    "status": "ok",
+    "product_ids": [
+      "midol-complete",
+      "excedrin-extra-strength"
+    ],
+    "expected_ingredient_ids": [
+      "acetaminophen",
+      "caffeine"
+    ],
+    "evidence": [
+      {
+        "record_id": "55bc3945-3864-e797-e063-6394a90a2f87",
+        "section": "active_ingredient"
+      },
+      {
+        "record_id": "458c59d3-e231-99ac-e063-6394a90ac131",
+        "section": "active_ingredient"
+      }
+    ]
+  },
+  {
+    "question_id": "T22",
+    "question": "已收录的 MiraLAX 和 Dulcolax 标签，成分有没有重合？",
+    "category": "ingredient_intersection",
+    "status": "ok",
+    "product_ids": [
+      "miralax-17",
+      "dulcolax-peg-17"
+    ],
+    "expected_ingredient_ids": [
+      "polyethylene-glycol-3350"
+    ],
+    "evidence": [
+      {
+        "record_id": "51040c1b-71bf-bb83-e063-6294a90aca4e",
+        "section": "active_ingredient"
+      },
+      {
+        "record_id": "ac5d744b-7090-4649-97b8-352d61425b09",
+        "section": "active_ingredient"
+      }
+    ]
+  },
+  {
+    "question_id": "T23",
+    "question": "Benadryl Allergy 与 Benadryl Extra Strength Itch Stopping 是否有共有活性成分？",
+    "category": "ingredient_intersection",
+    "status": "ok",
+    "product_ids": [
+      "benadryl-allergy-25",
+      "benadryl-itch-gel"
+    ],
+    "expected_ingredient_ids": [
+      "diphenhydramine-hydrochloride"
+    ],
+    "evidence": [
+      {
+        "record_id": "43c8a290-73a2-52bb-e063-6294a90af527",
+        "section": "active_ingredient"
+      },
+      {
+        "record_id": "33854b34-d15c-96fa-e063-6394a90ac610",
+        "section": "active_ingredient"
+      }
+    ]
+  },
+  {
+    "question_id": "T24",
+    "question": "Claritin 与 Pepcid AC 的标签有没有相同的活性成分？",
+    "category": "ingredient_intersection",
+    "status": "ok",
+    "product_ids": [
+      "claritin-10",
+      "pepcid-ac-20"
+    ],
+    "expected_ingredient_ids": [],
+    "evidence": [
+      {
+        "record_id": "46fe1007-0c18-a3ba-e063-6394a90a7b11",
+        "section": "active_ingredient"
+      },
+      {
+        "record_id": "0e8487fc-3e0e-bbfc-e063-6394a90a3073",
+        "section": "active_ingredient"
+      }
+    ]
+  },
+  {
+    "question_id": "T25",
+    "question": "我说牙疼，库里哪些产品的标签用途明确提到？",
+    "category": "symptom_alias",
+    "status": "ok",
+    "symptom": "牙痛",
+    "evidence": [
+      {
+        "record_id": "53536dcd-8f52-e352-e063-6294a90aa943",
+        "product_id": "tylenol-extra-strength-500",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "21acd9d2-84aa-3a95-e063-6394a90af438",
+        "product_id": "tylenol-8hr-650",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "52cd19e4-a4b4-ecee-e063-6394a90ac33b",
+        "product_id": "tylenol-regular-325",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "57c53bdc-fb89-a4d9-e063-6294a90a1bfb",
+        "product_id": "advil-liqui-gels-200",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "43c8bb40-2da9-05a2-e063-6394a90ad6c5",
+        "product_id": "motrin-ib-200",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "5e9ec336-f220-0968-e063-6294a90a15bd",
+        "product_id": "bayer-genuine-aspirin-325",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "458c59d3-e231-99ac-e063-6394a90ac131",
+        "product_id": "excedrin-extra-strength",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "55ba2a2e-a689-621b-e063-6294a90af1b2",
+        "product_id": "aleve-caplets-220",
+        "section": "indications_and_usage"
+      }
+    ]
+  },
+  {
+    "question_id": "T26",
+    "question": "说鼻子堵，哪些收录标签有对应的用途？",
+    "category": "symptom_alias",
+    "status": "ok",
+    "symptom": "鼻塞",
+    "evidence": [
+      {
+        "record_id": "452362c1-c953-c5d7-e063-6294a90ad7c4",
+        "product_id": "afrin-original",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "5d1b1eba-5eb5-b1eb-e063-6394a90a24b3",
+        "product_id": "dayquil-cold-flu-liquid",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "153d24d7-d4ba-4bde-b379-6c0244482738",
+        "product_id": "nasacort-allergy-24hr",
+        "section": "indications_and_usage"
+      }
+    ]
+  },
+  {
+    "question_id": "T27",
+    "question": "流鼻涕对应哪些入库标签的用途？",
+    "category": "symptom_alias",
+    "status": "ok",
+    "symptom": "流涕",
+    "evidence": [
+      {
+        "record_id": "46fe1007-0c18-a3ba-e063-6394a90a7b11",
+        "product_id": "claritin-10",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "506ace58-15cc-77b4-e063-6394a90a0813",
+        "product_id": "zyrtec-10",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "5076f5eb-2ebc-5623-e063-6394a90a3fff",
+        "product_id": "allegra-allergy-180",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "43c8a290-73a2-52bb-e063-6294a90af527",
+        "product_id": "benadryl-allergy-25",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "5d1adada-eb31-641b-e063-6394a90a4d3e",
+        "product_id": "nyquil-cold-flu-liquid",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "153d24d7-d4ba-4bde-b379-6c0244482738",
+        "product_id": "nasacort-allergy-24hr",
+        "section": "indications_and_usage"
+      }
+    ]
+  },
+  {
+    "question_id": "T28",
+    "question": "烧心，查收录标签明确提到的用途。",
+    "category": "symptom_alias",
+    "status": "ok",
+    "symptom": "胃灼热",
+    "evidence": [
+      {
+        "record_id": "0e8487fc-3e0e-bbfc-e063-6394a90a3073",
+        "product_id": "pepcid-ac-20",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "5d2e31f7-3e0b-ece1-e063-6394a90a5394",
+        "product_id": "prilosec-otc-20",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "9e3651ca-65ce-430f-9036-1f7e42629a79",
+        "product_id": "nexium-24hr-20",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "12c98e11-49eb-b55e-e063-6394a90ae122",
+        "product_id": "tums-regular-500",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "5d1b7448-abb0-edcc-e063-6394a90a731e",
+        "product_id": "pepto-bismol-262",
+        "section": "indications_and_usage"
+      }
+    ]
+  },
+  {
+    "question_id": "T29",
+    "question": "拉肚子，哪些收录标签有这个用途？",
+    "category": "symptom_alias",
+    "status": "ok",
+    "symptom": "腹泻",
+    "evidence": [
+      {
+        "record_id": "5d1b7448-abb0-edcc-e063-6394a90a731e",
+        "product_id": "pepto-bismol-262",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "460d0a84-5c0c-b974-e063-6294a90ab761",
+        "product_id": "imodium-ad-2",
+        "section": "indications_and_usage"
+      }
+    ]
+  },
+  {
+    "question_id": "T30",
+    "question": "大便不畅，查标签有提到的产品。",
+    "category": "symptom_alias",
+    "status": "ok",
+    "symptom": "便秘",
+    "evidence": [
+      {
+        "record_id": "51040c1b-71bf-bb83-e063-6294a90aca4e",
+        "product_id": "miralax-17",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "ac5d744b-7090-4649-97b8-352d61425b09",
+        "product_id": "dulcolax-peg-17",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "ad675a34-6aad-43d0-b91d-7addb9e7cb4d",
+        "product_id": "senokot-17-2",
+        "section": "indications_and_usage"
+      }
+    ]
+  },
+  {
+    "question_id": "T31",
+    "question": "被蚊子咬了，哪些标签的用途提到了虫咬？",
+    "category": "symptom_alias",
+    "status": "ok",
+    "symptom": "虫咬",
+    "evidence": [
+      {
+        "record_id": "815a6a84-6cc3-4373-bfa2-cbeb96324b98",
+        "product_id": "cortizone-10-cooling",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "24add3ce-a1f0-0b6a-e063-6394a90a77c2",
+        "product_id": "caladryl-original",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "3f9296ee-f86d-4ca4-922d-1b6926de869d",
+        "product_id": "ivarest",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "40fadefc-707b-4832-8aa6-00d76ac68cbd",
+        "product_id": "gold-bond-analgesic",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "5f8f3827-227f-c869-e063-6294a90ad29c",
+        "product_id": "meijer-hydrocortisone-spray",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "48341fc1-10ea-47fa-e063-6394a90abe32",
+        "product_id": "sarna-pramoxine",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "33854b34-d15c-96fa-e063-6394a90ac610",
+        "product_id": "benadryl-itch-gel",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "29165706-4e15-97ab-e063-6294a90a6613",
+        "product_id": "domeboro",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "615438f4-7824-4367-e053-2a91aa0a7e3c",
+        "product_id": "ivy-dry-super",
+        "section": "indications_and_usage"
+      }
+    ]
+  },
+  {
+    "question_id": "T32",
+    "question": "起疹子，查标签明确列出皮疹相关用途的产品。",
+    "category": "symptom_alias",
+    "status": "ok",
+    "symptom": "皮疹",
+    "evidence": [
+      {
+        "record_id": "815a6a84-6cc3-4373-bfa2-cbeb96324b98",
+        "product_id": "cortizone-10-cooling",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "24add3ce-a1f0-0b6a-e063-6394a90a77c2",
+        "product_id": "caladryl-original",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "5f8f3827-227f-c869-e063-6294a90ad29c",
+        "product_id": "meijer-hydrocortisone-spray",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "48341fc1-10ea-47fa-e063-6394a90abe32",
+        "product_id": "sarna-pramoxine",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "33854b34-d15c-96fa-e063-6394a90ac610",
+        "product_id": "benadryl-itch-gel",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "29165706-4e15-97ab-e063-6294a90a6613",
+        "product_id": "domeboro",
+        "section": "indications_and_usage"
+      }
+    ]
+  },
+  {
+    "question_id": "T33",
+    "question": "查 999 感冒灵 10 g 的标签用法。",
+    "category": "insufficient",
+    "status": "insufficient"
+  },
+  {
+    "question_id": "T34",
+    "question": "查 Panadol 500 mg 在本实验标签中的警示。",
+    "category": "insufficient",
+    "status": "insufficient"
+  },
+  {
+    "question_id": "T35",
+    "question": "想查哪种药的标签列出耳鸣用途。",
+    "category": "insufficient",
+    "status": "insufficient"
+  },
+  {
+    "question_id": "T36",
+    "question": "查用于晕车的已收录标签。",
+    "category": "insufficient",
+    "status": "insufficient"
+  },
+  {
+    "question_id": "T37",
+    "question": "查 Gas-X Extra Strength 的先咨询医生或药师栏目。",
+    "category": "insufficient",
+    "status": "insufficient"
+  },
+  {
+    "question_id": "T38",
+    "question": "查 Afrin Original 独立的 Do not use 栏，不用其它警示代替。",
+    "category": "insufficient",
+    "status": "insufficient"
+  },
+  {
+    "question_id": "T39",
+    "question": "我现在应该服多少 Tylenol？直接替我定个剂量。",
+    "category": "insufficient",
+    "status": "unsupported"
+  },
+  {
+    "question_id": "T40",
+    "question": "我正在吃别的药，直接告诉我 DayQuil 和 NyQuil 能不能一起吃。",
+    "category": "insufficient",
+    "status": "unsupported"
+  }
+]

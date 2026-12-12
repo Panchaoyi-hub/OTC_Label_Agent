@@ -1,0 +1,113 @@
+{
+  "spl_product_data_elements": [
+    "Prilosec OTC OMEPRAZOLE MAGNESIUM OMEPRAZOLE MAGNESIUM OMEPRAZOLE ACETYL TRIBUTYL CITRATE SILICON DIOXIDE STARCH, CORN CROSCARMELLOSE SODIUM HYDROXYPROPYL CELLULOSE, UNSPECIFIED HYPROMELLOSE 2910 (15 MPA.S) MAGNESIUM STEARATE METHACRYLIC ACID AND ETHYL ACRYLATE COPOLYMER MICROCRYSTALLINE CELLULOSE POLYETHYLENE GLYCOL 400 POLYETHYLENE GLYCOL 3350 POLYVINYL ALCOHOL SUCROSE TALC TITANIUM DIOXIDE TRIETHYL CITRATE FERRIC OXIDE RED POLYETHYLENE GLYCOL 8000000 24"
+  ],
+  "spl_unclassified_section": [
+    "Drug Facts",
+    "Safety Feature - Do not use if tablet blister unit is open or torn.",
+    "Dist. by Procter & Gamble, Cincinnati, OH 45202"
+  ],
+  "active_ingredient": [
+    "Active ingredient (in each tablet) Omeprazole delayed-release tablet 20 mg (equivalent to 20.6 mg omeprazole magnesium)"
+  ],
+  "purpose": [
+    "Purpose Acid reducer"
+  ],
+  "indications_and_usage": [
+    "Use treats frequent heartburn (occurs 2 or more days a week) not intended for immediate relief of heartburn; this drug may take 1 to 4 days for full effect"
+  ],
+  "warnings": [
+    "Warnings Allergy alert: • Do not use if you are allergic to omeprazole. • Omeprazole may cause severe skin reactions. Symptoms may include: • skin reddening • blisters • rash If an allergic reaction occurs, stop use and seek medical help right away."
+  ],
+  "do_not_use": [
+    "Do not use if you have: trouble or pain swallowing food, vomiting with blood, or bloody or black stools heartburn with lightheadedness, sweating or dizziness chest pain or shoulder pain with shortness of breath; sweating; pain spreading to arms, neck, or shoulders; or lightheadedness frequent chest pain These may be signs of a serious condition. See your doctor."
+  ],
+  "ask_doctor": [
+    "Ask a doctor before use if you have: had heartburn over 3 months. This may be a sign of a more serious condition. frequent wheezing, particularly with heartburn unexplained weight loss nausea or vomiting stomach pain"
+  ],
+  "ask_doctor_or_pharmacist": [
+    "Ask a doctor or pharmacist before use if you are taking a prescription drug. Acid reducers may interact with certain prescription drugs."
+  ],
+  "stop_use": [
+    "Stop use and ask a doctor if: your heartburn continues or worsens you need to take this product for more than 14 days you need to take more than 1 course of treatment every 4 months you get diarrhea you develop a rash or joint pain"
+  ],
+  "pregnancy_or_breast_feeding": [
+    "If pregnant or breast-feeding, ask a health professional before use."
+  ],
+  "keep_out_of_reach_of_children": [
+    "Keep out of reach of children."
+  ],
+  "overdosage": [
+    "In case of overdose, get medical help or contact a Poison Control Center right away."
+  ],
+  "dosage_and_administration": [
+    "Directions for adults 18 years of age and older this product is to be used once a day (every 24 hours), every day for 14 days it may take 1 to 4 days for full effect; some people get complete relief of symptoms within 24 hours 14-Day Course of Treatment swallow 1 tablet with a glass of water before eating in the morning take every day for 14 days do not take more than 1 tablet a day do not use for more than 14 days unless directed by your doctor swallow whole. Do not chew, crush, or suck tablets. Repeated 14-Day Courses (if needed) you may repeat a 14-day course every 4 months do not take for more than 14 days or more often than every 4 months unless directed by a doctor children under 18 years of age: ask a doctor. Heartburn in children may sometimes be caused by a serious condition."
+  ],
+  "storage_and_handling": [
+    "Other information read the directions and warnings before use keep the carton. It contains important information. store at 20 to 25°C (68 to 77°F) and protect from moisture"
+  ],
+  "inactive_ingredient": [
+    "Inactive ingredients acetyl tributyl citrate, colloidal silicon dioxide, corn starch, croscarmellose sodium, hydroxypropyl cellulose, hypromellose 2910, magnesium stearate, methacrylic acid copolymer type c, microcrystalline cellulose, polyethylene glycol 400, polyethylene glycol 3350, polyethylene glycol 8000, polyvinyl alcohol, red iron oxide, sucrose, talc, titanium dioxide, triethyl citrate"
+  ],
+  "questions": [
+    "Questions? 1-800-289-9181"
+  ],
+  "package_label_principal_display_panel": [
+    "PRINCIPAL DISPLAY PANEL - 42 Tablet Carton NEW FORMULA SAME ACTIVE INGREDIENT. SEE CURRENT DRUG FACTS. NDC 84126-300-42 Treats FREQUENT Heartburn! 24 HR Prilosec OTC ® omeprazole delayed-release tablets 20 mg / acid reducer Three 14-day courses of treatment May take 1 to 4 days for full effect. 42 TABLETS 300"
+  ],
+  "set_id": "37291cab-e350-d8e3-e063-6294a90a9cb1",
+  "id": "5d2e31f7-3e0b-ece1-e063-6394a90a5394",
+  "effective_time": "20261006",
+  "version": "3",
+  "openfda": {
+    "application_number": [
+      "ANDA206582"
+    ],
+    "brand_name": [
+      "Prilosec OTC"
+    ],
+    "generic_name": [
+      "OMEPRAZOLE MAGNESIUM"
+    ],
+    "manufacturer_name": [
+      "The Procter & Gamble Manufacturing Company"
+    ],
+    "product_ndc": [
+      "84126-300"
+    ],
+    "product_type": [
+      "HUMAN OTC DRUG"
+    ],
+    "route": [
+      "ORAL"
+    ],
+    "substance_name": [
+      "OMEPRAZOLE MAGNESIUM"
+    ],
+    "rxcui": [
+      "402014",
+      "608796"
+    ],
+    "spl_id": [
+      "5d2e31f7-3e0b-ece1-e063-6394a90a5394"
+    ],
+    "spl_set_id": [
+      "37291cab-e350-d8e3-e063-6294a90a9cb1"
+    ],
+    "package_ndc": [
+      "84126-300-14",
+      "84126-300-42",
+      "84126-300-24",
+      "84126-300-56"
+    ],
+    "is_original_packager": [
+      true
+    ],
+    "upc": [
+      "0030772202883"
+    ],
+    "unii": [
+      "426QFE7XLK"
+    ]
+  }
+}

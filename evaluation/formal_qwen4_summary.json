@@ -1,0 +1,39 @@
+{
+  "configured_models": [
+    "qwen4-max"
+  ],
+  "questions": 40,
+  "groups": {
+    "A_direct": {
+      "calls": 8,
+      "prompt_tokens": 468274,
+      "total_tokens": 480142,
+      "completion_tokens": 11868,
+      "answered": 40,
+      "invalid_reference_ids": []
+    },
+    "B_ontology": {
+      "calls": 8,
+      "prompt_tokens": 5330,
+      "total_tokens": 6834,
+      "completion_tokens": 1504,
+      "answered": 40,
+      "invalid_reference_ids": []
+    }
+  },
+  "statuses": {
+    "A_direct": {
+      "ok": 28,
+      "ambiguous": 4,
+      "insufficient": 6,
+      "unsupported": 2
+    },
+    "B_ontology": {
+      "ok": 28,
+      "ambiguous": 4,
+      "insufficient": 6,
+      "unsupported": 2
+    }
+  },
+  "ontology_mechanical_differences_vs_draft": {}
+}

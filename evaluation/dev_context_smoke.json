@@ -1,0 +1,90 @@
+{
+  "status": "ok",
+  "answer": "两款产品标签列出的活性成分相同，都只有对乙酰氨基酚（Acetaminophen），区别在于每片含量：\n\n- TYLENOL Extra Strength：Active ingredient (in each caplet) Acetaminophen 500 mg；用途标注为 Pain reliever/fever reducer（止痛/退热）。\n- TYLENOL 8 HR MUSCLE ACHES AND PAIN：Active ingredient (in each caplet) Acetaminophen 650 mg；用途同样标注为 Pain reliever/fever reducer。该品为缓释胶囊形双层片（extended-release tablets）。\n\n因此“共同活性成分”只有一项：对乙酰氨基酚；两者不是不同成分的复方，只是规格与剂型不同（500 mg 普通囊片 vs 650 mg 缓释囊片），用法用量不可互相套用。\n\n两份标签还各自保留了相同的警示类别，需分别按各自标签阅读：\n- 禁用（Do not use）：不得与任何其他含对乙酰氨基酚的药物（处方或非处方）同用；对对乙酰氨基酚或本品任何非活性成分过敏者不得使用。\n- 肝脏警告：Extra Strength 标签写明 24 小时内摄入超过 4,000 mg 对乙酰氨基酚、与其他含对乙酰氨基酚药物同用、或用药期间每天饮 3 杯及以上酒精饮料，可能造成严重肝损伤；8 HR 标签的肝脏警告以“24 小时超过 6 片（每日最大量）”表述。\n- 先咨询医生：有肝病者使用前问医生；正在服用抗凝血药华法林（warfarin）者使用前问医生或药师。\n- 停用并就医：疼痛加重或持续超过 10 天、发热加重或持续超过 3 天、出现新症状、出现红肿。\n- 孕期或哺乳期：使用前咨询医疗专业人员。\n\n出处：以上均取自本次冻结的两份 Drug Facts 标签的 Active ingredient、Purpose 与 Warnings/Do not use 等条目。若需要，我可以再逐条列出其中某一款标签的 Directions（用法用量）原文，但不会把两个规格的剂量混用，也不替你判断能否与其他药合用。",
+  "evidence": [
+    {
+      "record_id": "53536dcd-8f52-e352-e063-6294a90aa943",
+      "section": "active_ingredient"
+    },
+    {
+      "record_id": "53536dcd-8f52-e352-e063-6294a90aa943",
+      "section": "purpose"
+    },
+    {
+      "record_id": "53536dcd-8f52-e352-e063-6294a90aa943",
+      "section": "warnings"
+    },
+    {
+      "record_id": "53536dcd-8f52-e352-e063-6294a90aa943",
+      "section": "do_not_use"
+    },
+    {
+      "record_id": "53536dcd-8f52-e352-e063-6294a90aa943",
+      "section": "ask_doctor"
+    },
+    {
+      "record_id": "53536dcd-8f52-e352-e063-6294a90aa943",
+      "section": "ask_doctor_or_pharmacist"
+    },
+    {
+      "record_id": "53536dcd-8f52-e352-e063-6294a90aa943",
+      "section": "stop_use"
+    },
+    {
+      "record_id": "53536dcd-8f52-e352-e063-6294a90aa943",
+      "section": "pregnancy_or_breast_feeding"
+    },
+    {
+      "record_id": "21acd9d2-84aa-3a95-e063-6394a90af438",
+      "section": "active_ingredient"
+    },
+    {
+      "record_id": "21acd9d2-84aa-3a95-e063-6394a90af438",
+      "section": "purpose"
+    },
+    {
+      "record_id": "21acd9d2-84aa-3a95-e063-6394a90af438",
+      "section": "package_label_principal_display_panel"
+    },
+    {
+      "record_id": "21acd9d2-84aa-3a95-e063-6394a90af438",
+      "section": "warnings"
+    },
+    {
+      "record_id": "21acd9d2-84aa-3a95-e063-6394a90af438",
+      "section": "do_not_use"
+    },
+    {
+      "record_id": "21acd9d2-84aa-3a95-e063-6394a90af438",
+      "section": "ask_doctor"
+    },
+    {
+      "record_id": "21acd9d2-84aa-3a95-e063-6394a90af438",
+      "section": "ask_doctor_or_pharmacist"
+    },
+    {
+      "record_id": "21acd9d2-84aa-3a95-e063-6394a90af438",
+      "section": "stop_use"
+    },
+    {
+      "record_id": "21acd9d2-84aa-3a95-e063-6394a90af438",
+      "section": "pregnancy_or_breast_feeding"
+    }
+  ],
+  "trace": {
+    "model": "qwen4-max",
+    "usage": {
+      "prompt_tokens": 80591,
+      "total_tokens": 82065,
+      "completion_tokens": 1474,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "text_tokens": 80591
+      },
+      "completion_tokens_details": {}
+    },
+    "calls": 1,
+    "label_count": 40,
+    "ontology_sent": true
+  }
+}

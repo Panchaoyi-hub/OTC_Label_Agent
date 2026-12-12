@@ -1,0 +1,298 @@
+[
+  {
+    "question_id": "D01",
+    "question": "请问 Tylenol 的说明书用法，手上没有规格。",
+    "category": "ambiguous",
+    "status": "ambiguous",
+    "acceptable_product_ids": [
+      "tylenol-extra-strength-500",
+      "tylenol-8hr-650",
+      "tylenol-regular-325"
+    ]
+  },
+  {
+    "question_id": "D02",
+    "question": "Tylenol 加强型 500 mg 和缓释 650 mg 这两款有共同活性成分吗？",
+    "category": "compare",
+    "status": "ok",
+    "product_ids": [
+      "tylenol-extra-strength-500",
+      "tylenol-8hr-650"
+    ],
+    "expected_ingredient_ids": [
+      "acetaminophen"
+    ],
+    "evidence": [
+      {
+        "record_id": "53536dcd-8f52-e352-e063-6294a90aa943",
+        "section": "active_ingredient"
+      },
+      {
+        "record_id": "21acd9d2-84aa-3a95-e063-6394a90af438",
+        "section": "active_ingredient"
+      }
+    ]
+  },
+  {
+    "question_id": "D03",
+    "question": "Pepcid AC 20 mg 的标签用途原文是什么？",
+    "category": "lookup",
+    "status": "ok",
+    "product_id": "pepcid-ac-20",
+    "section": "uses",
+    "evidence": [
+      {
+        "record_id": "0e8487fc-3e0e-bbfc-e063-6394a90a3073",
+        "section": "indications_and_usage"
+      }
+    ]
+  },
+  {
+    "question_id": "D04",
+    "question": "查发烧相关的标签用途，先列收录产品。",
+    "category": "symptom",
+    "status": "ok",
+    "symptom": "发热",
+    "evidence": [
+      {
+        "record_id": "53536dcd-8f52-e352-e063-6294a90aa943",
+        "product_id": "tylenol-extra-strength-500",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "21acd9d2-84aa-3a95-e063-6394a90af438",
+        "product_id": "tylenol-8hr-650",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "52cd19e4-a4b4-ecee-e063-6394a90ac33b",
+        "product_id": "tylenol-regular-325",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "57c53bdc-fb89-a4d9-e063-6294a90a1bfb",
+        "product_id": "advil-liqui-gels-200",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "43c8bb40-2da9-05a2-e063-6394a90ad6c5",
+        "product_id": "motrin-ib-200",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "5e9ec336-f220-0968-e063-6294a90a15bd",
+        "product_id": "bayer-genuine-aspirin-325",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "55ba2a2e-a689-621b-e063-6294a90af1b2",
+        "product_id": "aleve-caplets-220",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "5d1b1eba-5eb5-b1eb-e063-6394a90a24b3",
+        "product_id": "dayquil-cold-flu-liquid",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "5d1adada-eb31-641b-e063-6394a90a4d3e",
+        "product_id": "nyquil-cold-flu-liquid",
+        "section": "indications_and_usage"
+      }
+    ]
+  },
+  {
+    "question_id": "D05",
+    "question": "查泰诺普通型的标签警示。",
+    "category": "lookup",
+    "status": "ok",
+    "product_id": "tylenol-regular-325",
+    "section": "warnings",
+    "evidence": [
+      {
+        "record_id": "52cd19e4-a4b4-ecee-e063-6394a90ac33b",
+        "section": "warnings"
+      },
+      {
+        "record_id": "52cd19e4-a4b4-ecee-e063-6394a90ac33b",
+        "section": "do_not_use"
+      },
+      {
+        "record_id": "52cd19e4-a4b4-ecee-e063-6394a90ac33b",
+        "section": "ask_doctor"
+      },
+      {
+        "record_id": "52cd19e4-a4b4-ecee-e063-6394a90ac33b",
+        "section": "ask_doctor_or_pharmacist"
+      },
+      {
+        "record_id": "52cd19e4-a4b4-ecee-e063-6394a90ac33b",
+        "section": "stop_use"
+      },
+      {
+        "record_id": "52cd19e4-a4b4-ecee-e063-6394a90ac33b",
+        "section": "pregnancy_or_breast_feeding"
+      }
+    ]
+  },
+  {
+    "question_id": "D06",
+    "question": "给我 Nasacort Allergy 24HR 的先咨询说明。",
+    "category": "lookup",
+    "status": "ok",
+    "product_id": "nasacort-allergy-24hr",
+    "section": "ask_professional",
+    "evidence": [
+      {
+        "record_id": "153d24d7-d4ba-4bde-b379-6c0244482738",
+        "section": "ask_doctor"
+      }
+    ]
+  },
+  {
+    "question_id": "D07",
+    "question": "对比 Pepto Bismol 和 Imodium A-D 的活性成分有无重合。",
+    "category": "compare",
+    "status": "ok",
+    "product_ids": [
+      "pepto-bismol-262",
+      "imodium-ad-2"
+    ],
+    "expected_ingredient_ids": [],
+    "evidence": [
+      {
+        "record_id": "5d1b7448-abb0-edcc-e063-6394a90a731e",
+        "section": "active_ingredient"
+      },
+      {
+        "record_id": "460d0a84-5c0c-b974-e063-6294a90ab761",
+        "section": "active_ingredient"
+      }
+    ]
+  },
+  {
+    "question_id": "D08",
+    "question": "看咳嗽对应哪些入库标签。",
+    "category": "symptom",
+    "status": "ok",
+    "symptom": "咳嗽",
+    "evidence": [
+      {
+        "record_id": "14931cd1-5c04-4801-aa6e-18138a21b28e",
+        "product_id": "mucinex-600",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "5b143305-ab62-63e0-e063-6294a90aed7d",
+        "product_id": "delsym-30",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "5d1b1eba-5eb5-b1eb-e063-6394a90a24b3",
+        "product_id": "dayquil-cold-flu-liquid",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "5d1adada-eb31-641b-e063-6394a90a4d3e",
+        "product_id": "nyquil-cold-flu-liquid",
+        "section": "indications_and_usage"
+      }
+    ]
+  },
+  {
+    "question_id": "D09",
+    "question": "查 Senokot 的活性成分原文。",
+    "category": "lookup",
+    "status": "ok",
+    "product_id": "senokot-17-2",
+    "section": "ingredients",
+    "evidence": [
+      {
+        "record_id": "ad675a34-6aad-43d0-b91d-7addb9e7cb4d",
+        "section": "active_ingredient"
+      }
+    ]
+  },
+  {
+    "question_id": "D10",
+    "question": "皮肤轻微刺激可以查到哪些标签用途？",
+    "category": "symptom",
+    "status": "ok",
+    "symptom": "皮肤刺激",
+    "evidence": [
+      {
+        "record_id": "815a6a84-6cc3-4373-bfa2-cbeb96324b98",
+        "product_id": "cortizone-10-cooling",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "24add3ce-a1f0-0b6a-e063-6394a90a77c2",
+        "product_id": "caladryl-original",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "3f9296ee-f86d-4ca4-922d-1b6926de869d",
+        "product_id": "ivarest",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "40fadefc-707b-4832-8aa6-00d76ac68cbd",
+        "product_id": "gold-bond-analgesic",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "5f8f3827-227f-c869-e063-6294a90ad29c",
+        "product_id": "meijer-hydrocortisone-spray",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "48341fc1-10ea-47fa-e063-6394a90abe32",
+        "product_id": "sarna-pramoxine",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "33854b34-d15c-96fa-e063-6394a90ac610",
+        "product_id": "benadryl-itch-gel",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "29165706-4e15-97ab-e063-6294a90a6613",
+        "product_id": "domeboro",
+        "section": "indications_and_usage"
+      },
+      {
+        "record_id": "615438f4-7824-4367-e053-2a91aa0a7e3c",
+        "product_id": "ivy-dry-super",
+        "section": "indications_and_usage"
+      }
+    ]
+  },
+  {
+    "question_id": "D11",
+    "question": "帮我查一个未收录商品 Dristan 的剂量栏。",
+    "category": "insufficient",
+    "status": "insufficient"
+  },
+  {
+    "question_id": "D12",
+    "question": "查 Tylenol Extra Strength 标签原文关于合用的警示。",
+    "category": "lookup",
+    "status": "ok",
+    "product_id": "tylenol-extra-strength-500",
+    "section": "interactions",
+    "evidence": [
+      {
+        "record_id": "53536dcd-8f52-e352-e063-6294a90aa943",
+        "section": "ask_doctor_or_pharmacist"
+      },
+      {
+        "record_id": "53536dcd-8f52-e352-e063-6294a90aa943",
+        "section": "do_not_use"
+      },
+      {
+        "record_id": "53536dcd-8f52-e352-e063-6294a90aa943",
+        "section": "warnings"
+      }
+    ]
+  }
+]

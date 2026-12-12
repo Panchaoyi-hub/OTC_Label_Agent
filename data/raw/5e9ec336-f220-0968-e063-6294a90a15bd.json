@@ -1,0 +1,135 @@
+{
+  "spl_product_data_elements": [
+    "Bayer Genuine Aspirin Aspirin ASPIRIN ASPIRIN CARNAUBA WAX STARCH, CORN HYPROMELLOSES POWDERED CELLULOSE TRIACETIN BAYER"
+  ],
+  "spl_unclassified_section": [
+    "Drug Facts"
+  ],
+  "active_ingredient": [
+    "Active ingredient (in each tablet) Aspirin 325 mg (NSAID) nonsteroidal anti-inflammatory drug"
+  ],
+  "purpose": [
+    "Purposes Pain reliever/fever reducer"
+  ],
+  "indications_and_usage": [
+    "Uses temporarily relieves headache muscle pain toothache menstrual pain pain and fever of colds minor pain of arthritis"
+  ],
+  "warnings": [
+    "Warnings Reye's syndrome Children and teenagers who have or are recovering from chicken pox or flu-like symptoms should not use this product. When using this product, if changes in behavior with nausea and vomiting occur, consult a doctor because these symptoms could be an early sign of Reye's syndrome, a rare but serious illness. Allergy alert Aspirin may cause a severe allergic reaction which may include: hives facial swelling asthma (wheezing) shock Stomach bleeding warning This product contains an NSAID, which may cause severe stomach bleeding. The chance is higher if you are age 60 or older have had stomach ulcers or bleeding problems take a blood thinning (anticoagulant) or steroid drug take other drugs containing prescription or nonprescription NSAIDs (aspirin, ibuprofen, naproxen, or others) have 3 or more alcoholic drinks every day while using this product take more or for a longer time than directed Do not use if you are allergic to aspirin or any other pain reliever/fever reducer Ask a doctor before use if stomach bleeding warning applies to you you have a history of stomach problems, such as heartburn you have high blood pressure, heart disease, liver cirrhosis, or kidney disease you are taking a diuretic you have asthma Ask a doctor or pharmacist before use if you are taking a prescription drug for gout diabetes arthritis Stop use and ask a doctor if an allergic reaction occurs. Seek medical help right away. you experience any of the following signs of stomach bleeding: feel faint vomit blood have bloody or black stools have stomach pain that does not get better pain gets worse or lasts more than 10 days redness or swelling is present fever lasts more than 3 days new symptoms occur ringing in the ears or a loss of hearing occurs If pregnant or breast-feeding, ask a health professional before use. It is especially important not to use aspirin during the last 3 months of pregnancy unless definitely directed to do so by a doctor because it may cause problems in the unborn child or complications during delivery. Keep out of reach of children. In case of overdose, get medical help or contact a Poison Control Center right away."
+  ],
+  "do_not_use": [
+    "Do not use if you are allergic to aspirin or any other pain reliever/fever reducer"
+  ],
+  "ask_doctor": [
+    "Ask a doctor before use if stomach bleeding warning applies to you you have a history of stomach problems, such as heartburn you have high blood pressure, heart disease, liver cirrhosis, or kidney disease you are taking a diuretic you have asthma"
+  ],
+  "ask_doctor_or_pharmacist": [
+    "Ask a doctor or pharmacist before use if you are taking a prescription drug for gout diabetes arthritis"
+  ],
+  "stop_use": [
+    "Stop use and ask a doctor if an allergic reaction occurs. Seek medical help right away. you experience any of the following signs of stomach bleeding: feel faint vomit blood have bloody or black stools have stomach pain that does not get better pain gets worse or lasts more than 10 days redness or swelling is present fever lasts more than 3 days new symptoms occur ringing in the ears or a loss of hearing occurs"
+  ],
+  "pregnancy_or_breast_feeding": [
+    "If pregnant or breast-feeding, ask a health professional before use. It is especially important not to use aspirin during the last 3 months of pregnancy unless definitely directed to do so by a doctor because it may cause problems in the unborn child or complications during delivery."
+  ],
+  "keep_out_of_reach_of_children": [
+    "Keep out of reach of children. In case of overdose, get medical help or contact a Poison Control Center right away."
+  ],
+  "dosage_and_administration": [
+    "Directions drink a full glass of water with each dose adults and children 12 years and over: take 1 or 2 tablets every 4 hours or 3 tablets every 6 hours, not to exceed 12 tablets in 24 hours children under 12 years: consult a doctor"
+  ],
+  "storage_and_handling": [
+    "Other information save carton for full directions and warnings store at room temperature"
+  ],
+  "inactive_ingredient": [
+    "Inactive ingredients carnauba wax may contain this ingredient , corn starch, hypromellose, powdered cellulose, triacetin"
+  ],
+  "questions": [
+    "Questions or comments? 1-800-331-4536 (Mon – Fri 9AM – 5PM EST) or www.bayeraspirin.com"
+  ],
+  "package_label_principal_display_panel": [
+    "PRINCIPAL DISPLAY PANEL 2 tablets 1828-1 1828-2 1828-4 1828-6",
+    "25 Pouches 25 Pouches 25tablets",
+    "50 Pouches 50 Pouches 50pouches"
+  ],
+  "set_id": "3ca776c2-47ed-5107-e063-6394a90ac5df",
+  "id": "5e9ec336-f220-0968-e063-6294a90a15bd",
+  "effective_time": "20261024",
+  "version": "5",
+  "openfda": {
+    "application_number": [
+      "M013"
+    ],
+    "brand_name": [
+      "Bayer Genuine Aspirin"
+    ],
+    "generic_name": [
+      "ASPIRIN"
+    ],
+    "manufacturer_name": [
+      "Select Consumer Group"
+    ],
+    "product_ndc": [
+      "85237-1828"
+    ],
+    "product_type": [
+      "HUMAN OTC DRUG"
+    ],
+    "route": [
+      "ORAL"
+    ],
+    "substance_name": [
+      "ASPIRIN"
+    ],
+    "rxcui": [
+      "211874",
+      "212033"
+    ],
+    "spl_id": [
+      "5e9ec336-f220-0968-e063-6294a90a15bd"
+    ],
+    "spl_set_id": [
+      "3ca776c2-47ed-5107-e063-6394a90ac5df"
+    ],
+    "package_ndc": [
+      "85237-1828-0",
+      "85237-1828-6",
+      "85237-1828-2",
+      "85237-1828-4"
+    ],
+    "original_packager_product_ndc": [
+      "0280-2000"
+    ],
+    "upc": [
+      "0655708218280",
+      "0655708018286",
+      "0655708118283",
+      "0655708018248"
+    ],
+    "nui": [
+      "N0000000160",
+      "N0000008836",
+      "M0001335",
+      "N0000175722",
+      "N0000175578",
+      "N0000008832"
+    ],
+    "pharm_class_moa": [
+      "Cyclooxygenase Inhibitors [MoA]"
+    ],
+    "pharm_class_pe": [
+      "Decreased Prostaglandin Production [PE]",
+      "Decreased Platelet Aggregation [PE]"
+    ],
+    "pharm_class_cs": [
+      "Anti-Inflammatory Agents, Non-Steroidal [CS]"
+    ],
+    "pharm_class_epc": [
+      "Nonsteroidal Anti-inflammatory Drug [EPC]",
+      "Platelet Aggregation Inhibitor [EPC]"
+    ],
+    "unii": [
+      "R16CO5Y76E"
+    ]
+  }
+}

@@ -1,0 +1,598 @@
+[
+  {
+    "product_id": "tylenol-extra-strength-500",
+    "label_id": "53536dcd-8f52-e352-e063-6294a90aa943",
+    "active_ingredient_evidence": [
+      "Active ingredient (in each caplet) Acetaminophen 500 mg"
+    ],
+    "harmonized_substance_name": [
+      "ACETAMINOPHEN"
+    ],
+    "ndc": [
+      "50580-108"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "tylenol-8hr-650",
+    "label_id": "21acd9d2-84aa-3a95-e063-6394a90af438",
+    "active_ingredient_evidence": [
+      "Active ingredient (in each caplet) Acetaminophen 650 mg"
+    ],
+    "harmonized_substance_name": [
+      "ACETAMINOPHEN"
+    ],
+    "ndc": [
+      "50580-576"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "tylenol-regular-325",
+    "label_id": "52cd19e4-a4b4-ecee-e063-6394a90ac33b",
+    "active_ingredient_evidence": [
+      "Active ingredient (in each tablet) Acetaminophen 325 mg"
+    ],
+    "harmonized_substance_name": [
+      "ACETAMINOPHEN"
+    ],
+    "ndc": [
+      "50580-496"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "advil-liqui-gels-200",
+    "label_id": "57c53bdc-fb89-a4d9-e063-6294a90a1bfb",
+    "active_ingredient_evidence": [
+      "Active ingredient (in each capsule) Solubilized ibuprofen equal to 200 mg ibuprofen (NSAID)* (present as the free acid and potassium salt) *nonsteroidal anti-inflammatory drug"
+    ],
+    "harmonized_substance_name": [
+      "IBUPROFEN"
+    ],
+    "ndc": [
+      "0573-0149",
+      "0573-0169",
+      "0573-1769"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "motrin-ib-200",
+    "label_id": "43c8bb40-2da9-05a2-e063-6394a90ad6c5",
+    "active_ingredient_evidence": [
+      "Active ingredient (in each caplet) Ibuprofen 200 mg (NSAID) nonsteroidal anti-inflammatory drug"
+    ],
+    "harmonized_substance_name": [
+      "IBUPROFEN"
+    ],
+    "ndc": [
+      "70264-029"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "bayer-genuine-aspirin-325",
+    "label_id": "5e9ec336-f220-0968-e063-6294a90a15bd",
+    "active_ingredient_evidence": [
+      "Active ingredient (in each tablet) Aspirin 325 mg (NSAID) nonsteroidal anti-inflammatory drug"
+    ],
+    "harmonized_substance_name": [
+      "ASPIRIN"
+    ],
+    "ndc": [
+      "85237-1828"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "excedrin-extra-strength",
+    "label_id": "458c59d3-e231-99ac-e063-6394a90ac131",
+    "active_ingredient_evidence": [
+      "Active ingredients (in each caplet) Purposes Acetaminophen 250 mg Pain reliever Aspirin 250 mg (NSAID nonsteroidal anti-inflammatory drug ) Pain reliever Caffeine 65 mg Pain reliever aid"
+    ],
+    "harmonized_substance_name": [
+      "ACETAMINOPHEN",
+      "ASPIRIN",
+      "CAFFEINE"
+    ],
+    "ndc": [
+      "66715-6410",
+      "66715-9810",
+      "66715-6510"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "excedrin-migraine",
+    "label_id": "5e9e9936-1c73-e9b3-e063-6394a90a53e7",
+    "active_ingredient_evidence": [
+      "Active ingredients (in each caplet) Acetaminophen 250 mg Aspirin 250 mg (NSAID*) Caffeine 65 mg *nonsteroidal anti-inflammatory drug"
+    ],
+    "harmonized_substance_name": [
+      "ACETAMINOPHEN",
+      "ASPIRIN",
+      "CAFFEINE"
+    ],
+    "ndc": [
+      "85237-1871"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "midol-complete",
+    "label_id": "55bc3945-3864-e797-e063-6394a90a2f87",
+    "active_ingredient_evidence": [
+      "Active ingredients (in each caplet) Purpose Acetaminophen 500 mg Pain reliever Caffeine 60 mg Diuretic Pyrilamine maleate 15 mg Antihistamine"
+    ],
+    "harmonized_substance_name": [
+      "ACETAMINOPHEN",
+      "CAFFEINE",
+      "PYRILAMINE MALEATE"
+    ],
+    "ndc": [
+      "85237-1841"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "aleve-caplets-220",
+    "label_id": "55ba2a2e-a689-621b-e063-6294a90af1b2",
+    "active_ingredient_evidence": [
+      "Active ingredient (in each caplet) Naproxen sodium 220 mg (naproxen 200 mg) (NSAID) *nonsteroidal anti-inflammatory drug"
+    ],
+    "harmonized_substance_name": [
+      "NAPROXEN SODIUM"
+    ],
+    "ndc": [
+      "85237-1832"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "claritin-10",
+    "label_id": "46fe1007-0c18-a3ba-e063-6394a90a7b11",
+    "active_ingredient_evidence": [
+      "Active ingredient (in each tablet) Loratadine, 10 mg USP"
+    ],
+    "harmonized_substance_name": [
+      "LORATADINE"
+    ],
+    "ndc": [
+      "85237-1630"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "zyrtec-10",
+    "label_id": "506ace58-15cc-77b4-e063-6394a90a0813",
+    "active_ingredient_evidence": [
+      "Active ingredient (in each tablet) Cetirizine HCl 10 mg"
+    ],
+    "harmonized_substance_name": [
+      "CETIRIZINE HYDROCHLORIDE"
+    ],
+    "ndc": [
+      "50580-753"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "allegra-allergy-180",
+    "label_id": "5076f5eb-2ebc-5623-e063-6394a90a3fff",
+    "active_ingredient_evidence": [
+      "Active ingredient (in each tablet) Fexofenadine HCl 180 mg"
+    ],
+    "harmonized_substance_name": [
+      "FEXOFENADINE HYDROCHLORIDE"
+    ],
+    "ndc": [
+      "66715-6507",
+      "66715-9707"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "benadryl-allergy-25",
+    "label_id": "43c8a290-73a2-52bb-e063-6294a90af527",
+    "active_ingredient_evidence": [
+      "Active ingredient (in each tablet) Diphenhydramine HCl - 25 mg Purpose Antihistamine"
+    ],
+    "harmonized_substance_name": [
+      "DIPHENHYDRAMINE HYDROCHLORIDE"
+    ],
+    "ndc": [
+      "70264-024"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "afrin-original",
+    "label_id": "452362c1-c953-c5d7-e063-6294a90ad7c4",
+    "active_ingredient_evidence": [
+      "Active ingredient Oxymetazoline hydrochloride 0.05%"
+    ],
+    "harmonized_substance_name": [
+      "OXYMETAZOLINE HYDROCHLORIDE"
+    ],
+    "ndc": [
+      "11523-1167"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "mucinex-600",
+    "label_id": "14931cd1-5c04-4801-aa6e-18138a21b28e",
+    "active_ingredient_evidence": [
+      "Active ingredient (in each extended-release bi-layer tablet) Guaifenesin 600 mg"
+    ],
+    "harmonized_substance_name": [
+      "GUAIFENESIN"
+    ],
+    "ndc": [
+      "63629-7115"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "delsym-30",
+    "label_id": "5b143305-ab62-63e0-e063-6294a90aed7d",
+    "active_ingredient_evidence": [
+      "Active ingredient (in each 5 mL) Dextromethorphan polistirex equivalent to 30 mg dextromethorphan hydrobromide"
+    ],
+    "harmonized_substance_name": [
+      "DEXTROMETHORPHAN"
+    ],
+    "ndc": [
+      "63824-175"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "dayquil-cold-flu-liquid",
+    "label_id": "5d1b1eba-5eb5-b1eb-e063-6394a90a24b3",
+    "active_ingredient_evidence": [
+      "Active ingredients (in each 15 mL) Acetaminophen 325 mg Dextromethorphan HBr 10 mg Phenylephrine HCl 5 mg Purpose Pain reliever/fever reducer Cough suppressant Nasal decongestant"
+    ],
+    "harmonized_substance_name": [
+      "ACETAMINOPHEN",
+      "DEXTROMETHORPHAN HYDROBROMIDE",
+      "PHENYLEPHRINE HYDROCHLORIDE"
+    ],
+    "ndc": [
+      "69423-788"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "nyquil-cold-flu-liquid",
+    "label_id": "5d1adada-eb31-641b-e063-6394a90a4d3e",
+    "active_ingredient_evidence": [
+      "Active ingredients (in each 30 mL) Acetaminophen 650 mg Dextromethorphan HBr 30 mg Doxylamine succinate 12.5 mg"
+    ],
+    "harmonized_substance_name": [
+      "ACETAMINOPHEN",
+      "DEXTROMETHORPHAN HYDROBROMIDE",
+      "DOXYLAMINE SUCCINATE"
+    ],
+    "ndc": [
+      "84126-342"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "nasacort-allergy-24hr",
+    "label_id": "153d24d7-d4ba-4bde-b379-6c0244482738",
+    "active_ingredient_evidence": [
+      "Active ingredient (in each spray) Triamcinolone acetonide 55 mcg (glucocorticoid)"
+    ],
+    "harmonized_substance_name": [
+      "TRIAMCINOLONE ACETONIDE"
+    ],
+    "ndc": [
+      "41167-5800"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "pepcid-ac-20",
+    "label_id": "0e8487fc-3e0e-bbfc-e063-6394a90a3073",
+    "active_ingredient_evidence": [
+      "Active ingredient (in each tablet) Famotidine 20 mg"
+    ],
+    "harmonized_substance_name": [
+      "FAMOTIDINE"
+    ],
+    "ndc": [
+      "66715-9748"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "prilosec-otc-20",
+    "label_id": "5d2e31f7-3e0b-ece1-e063-6394a90a5394",
+    "active_ingredient_evidence": [
+      "Active ingredient (in each tablet) Omeprazole delayed-release tablet 20 mg (equivalent to 20.6 mg omeprazole magnesium)"
+    ],
+    "harmonized_substance_name": [
+      "OMEPRAZOLE MAGNESIUM"
+    ],
+    "ndc": [
+      "84126-300"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "nexium-24hr-20",
+    "label_id": "9e3651ca-65ce-430f-9036-1f7e42629a79",
+    "active_ingredient_evidence": [
+      "Active ingredient (in each tablet) Esomeprazole 20 mg (Each delayed-release tablet corresponds to 22.3 mg esomeprazole magnesium trihydrate)"
+    ],
+    "harmonized_substance_name": [
+      "ESOMEPRAZOLE MAGNESIUM TRIHYDRATE"
+    ],
+    "ndc": [
+      "0573-2451"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "tums-regular-500",
+    "label_id": "12c98e11-49eb-b55e-e063-6394a90ae122",
+    "active_ingredient_evidence": [
+      "Active ingredient (per tablet) Calcium Carbonate USP 500mg"
+    ],
+    "harmonized_substance_name": [
+      "CALCIUM CARBONATE"
+    ],
+    "ndc": [
+      "0135-0611"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "pepto-bismol-262",
+    "label_id": "5d1b7448-abb0-edcc-e063-6394a90a731e",
+    "active_ingredient_evidence": [
+      "Active ingredient (in each chewable tablet) Bismuth subsalicylate 262 mg"
+    ],
+    "harmonized_substance_name": [
+      "BISMUTH SUBSALICYLATE"
+    ],
+    "ndc": [
+      "84126-321"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "imodium-ad-2",
+    "label_id": "460d0a84-5c0c-b974-e063-6294a90ab761",
+    "active_ingredient_evidence": [
+      "Active ingredient (in each capsule) Loperamide HCl 2 mg"
+    ],
+    "harmonized_substance_name": [
+      "LOPERAMIDE HYDROCHLORIDE"
+    ],
+    "ndc": [
+      "50580-367"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "miralax-17",
+    "label_id": "51040c1b-71bf-bb83-e063-6294a90aca4e",
+    "active_ingredient_evidence": [
+      "Active ingredient (in each dose) (Bottle Only) Polyethylene Glycol 3350, 17 g (cap filled to line)",
+      "Active ingredient (in each dose) (Packet Only) Polyethylene Glycol 3350, 17 g"
+    ],
+    "harmonized_substance_name": [
+      "POLYETHYLENE GLYCOL 3350"
+    ],
+    "ndc": [
+      "11523-4357",
+      "11523-7268",
+      "11523-7234",
+      "11523-7341"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "dulcolax-peg-17",
+    "label_id": "ac5d744b-7090-4649-97b8-352d61425b09",
+    "active_ingredient_evidence": [
+      "Active ingredient (in each dose) Polyethylene Glycol 3350, 17 g (cap filled to line)"
+    ],
+    "harmonized_substance_name": [
+      "POLYETHYLENE GLYCOL 3350"
+    ],
+    "ndc": [
+      "41167-0223"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "senokot-17-2",
+    "label_id": "ad675a34-6aad-43d0-b91d-7addb9e7cb4d",
+    "active_ingredient_evidence": [
+      "Active ingredient (in each tablet) Sennosides 17.2 mg"
+    ],
+    "harmonized_substance_name": [
+      "SENNOSIDES"
+    ],
+    "ndc": [
+      "67618-120"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "gas-x-extra-125",
+    "label_id": "13305fe6-fce2-4568-8722-d927e2545baf",
+    "active_ingredient_evidence": [
+      "Active ingredient (in each tablet) Simethicone 125 mg"
+    ],
+    "harmonized_substance_name": [
+      "DIMETHICONE, UNSPECIFIED"
+    ],
+    "ndc": [
+      "0067-0129"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "cortizone-10-cooling",
+    "label_id": "815a6a84-6cc3-4373-bfa2-cbeb96324b98",
+    "active_ingredient_evidence": [
+      "Active Ingredient : Hydrocortisone 1%",
+      "Active Ingredient: Hydrocortisone 1%",
+      "Active Ingredient: Hydrocortisone 1%",
+      "Active Ingredient: Hydrocortisone 1%",
+      "Active Ingredient: Hydrocortisone 1%"
+    ],
+    "harmonized_substance_name": [
+      "HYDROCORTISONE"
+    ],
+    "ndc": [
+      "41167-0035",
+      "41167-0036",
+      "41167-0039",
+      "41167-0339",
+      "41167-0105"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "caladryl-original",
+    "label_id": "24add3ce-a1f0-0b6a-e063-6394a90a77c2",
+    "active_ingredient_evidence": [
+      "Active ingredients Purpose Calamine 8% Skin protectant Pramoxine HCl 1% Topical analgesic"
+    ],
+    "harmonized_substance_name": [
+      "FERRIC OXIDE RED",
+      "ZINC OXIDE",
+      "PRAMOXINE HYDROCHLORIDE"
+    ],
+    "ndc": [
+      "0187-5465"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "ivarest",
+    "label_id": "3f9296ee-f86d-4ca4-922d-1b6926de869d",
+    "active_ingredient_evidence": [
+      "Active ingredients Purpose Calamine 14.0 % (w/w) Skin protectant Benzyl Alcohol 10.5 % (w/w) External analgesic Diphenhydramine Hydrochloride 2.0 % (w/w) External analgesic"
+    ],
+    "harmonized_substance_name": [
+      "ZINC OXIDE",
+      "BENZYL ALCOHOL",
+      "DIPHENHYDRAMINE HYDROCHLORIDE"
+    ],
+    "ndc": [
+      "10157-9077"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "gold-bond-analgesic",
+    "label_id": "40fadefc-707b-4832-8aa6-00d76ac68cbd",
+    "active_ingredient_evidence": [
+      "Active ingredients Menthol 0.5% Pramoxine hydrochloride 1%"
+    ],
+    "harmonized_substance_name": [
+      "PRAMOXINE HYDROCHLORIDE",
+      "MENTHOL"
+    ],
+    "ndc": [
+      "84714-0507"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "meijer-hydrocortisone-spray",
+    "label_id": "5f8f3827-227f-c869-e063-6294a90ad29c",
+    "active_ingredient_evidence": [
+      "Active ingredient Hydrocortisone 1%"
+    ],
+    "harmonized_substance_name": [
+      "HYDROCORTISONE"
+    ],
+    "ndc": [
+      "79481-9967"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "calamine-zinc-lotion",
+    "label_id": "5b85784d-fcef-31cf-e063-6294a90a42e7",
+    "active_ingredient_evidence": [
+      "Active ingredients Calamine 8% Zinc oxide 8%"
+    ],
+    "harmonized_substance_name": [
+      "FERRIC OXIDE RED",
+      "ZINC OXIDE"
+    ],
+    "ndc": [
+      "11344-063"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "sarna-pramoxine",
+    "label_id": "48341fc1-10ea-47fa-e063-6394a90abe32",
+    "active_ingredient_evidence": [
+      "Active ingredient Pramoxine Hydrochloride 1%"
+    ],
+    "harmonized_substance_name": [
+      "PRAMOXINE HYDROCHLORIDE"
+    ],
+    "ndc": [
+      "0316-0230"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "benadryl-itch-gel",
+    "label_id": "33854b34-d15c-96fa-e063-6394a90ac610",
+    "active_ingredient_evidence": [
+      "Active ingredient Diphenhydramine HCl 2%"
+    ],
+    "harmonized_substance_name": [
+      "DIPHENHYDRAMINE HYDROCHLORIDE"
+    ],
+    "ndc": [
+      "69968-0242"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "domeboro",
+    "label_id": "29165706-4e15-97ab-e063-6294a90a6613",
+    "active_ingredient_evidence": [
+      "Active Ingredients (in each packet) Purpose Aluminum sulfate tetradecahydrate, 1347 mg Astringent* Calcium acetate monohydrate, 952 mg Astringent* *When combined together in water, these ingredients form the active ingredient aluminum acetate. See Directions."
+    ],
+    "harmonized_substance_name": [
+      "ALUMINUM SULFATE TETRADECAHYDRATE",
+      "CALCIUM ACETATE MONOHYDRATE"
+    ],
+    "ndc": [
+      "16864-240"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  },
+  {
+    "product_id": "ivy-dry-super",
+    "label_id": "615438f4-7824-4367-e053-2a91aa0a7e3c",
+    "active_ingredient_evidence": [
+      "Active Ingredients Benzyl Alcohol 10% Camphor 0.5% Menthol 0.25% Purpose External Analgesic"
+    ],
+    "harmonized_substance_name": [
+      "BENZYL ALCOHOL",
+      "CAMPHOR (SYNTHETIC)",
+      "MENTHOL"
+    ],
+    "ndc": [
+      "49546-106"
+    ],
+    "check_note": "成分以 Drug Facts 活性成分栏标法为准。"
+  }
+]

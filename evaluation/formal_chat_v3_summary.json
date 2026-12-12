@@ -1,0 +1,69 @@
+{
+  "protocol": "frozen-label-ontology-chat-v3",
+  "configured_models": [
+    "deepseek-v4.1-flash-1017"
+  ],
+  "questions": 40,
+  "groups": {
+    "A_direct": {
+      "calls": 4,
+      "prompt_tokens": 275897,
+      "total_tokens": 283263,
+      "completion_tokens": 7366,
+      "answered": 40,
+      "invalid_reference_ids": []
+    },
+    "B_ontology": {
+      "calls": 4,
+      "prompt_tokens": 316553,
+      "total_tokens": 323243,
+      "completion_tokens": 6690,
+      "answered": 40,
+      "invalid_reference_ids": []
+    }
+  },
+  "statuses": {
+    "A_direct": {
+      "ok": 31,
+      "ambiguous": 4,
+      "unsupported": 4,
+      "insufficient": 1
+    },
+    "B_ontology": {
+      "ok": 30,
+      "ambiguous": 4,
+      "insufficient": 4,
+      "unsupported": 2
+    }
+  },
+  "status_differences_vs_draft": {
+    "A_direct": [
+      "T33",
+      "T34",
+      "T35",
+      "T37",
+      "T38"
+    ],
+    "B_ontology": [
+      "T37",
+      "T38"
+    ]
+  },
+  "expected_source_coverage": {
+    "A_direct": {
+      "eligible": 28,
+      "complete": 26,
+      "exact_product_set": 26,
+      "incomplete_question_ids": [
+        "T27",
+        "T32"
+      ]
+    },
+    "B_ontology": {
+      "eligible": 28,
+      "complete": 28,
+      "exact_product_set": 28,
+      "incomplete_question_ids": []
+    }
+  }
+}

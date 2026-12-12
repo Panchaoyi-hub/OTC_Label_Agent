@@ -1,0 +1,62 @@
+[
+  {
+    "id": "D01",
+    "category": "ambiguous",
+    "question": "请问 Tylenol 的说明书用法，手上没有规格。"
+  },
+  {
+    "id": "D02",
+    "category": "compare",
+    "question": "Tylenol 加强型 500 mg 和缓释 650 mg 这两款有共同活性成分吗？"
+  },
+  {
+    "id": "D03",
+    "category": "lookup",
+    "question": "Pepcid AC 20 mg 的标签用途原文是什么？"
+  },
+  {
+    "id": "D04",
+    "category": "symptom",
+    "question": "查发烧相关的标签用途，先列收录产品。"
+  },
+  {
+    "id": "D05",
+    "category": "lookup",
+    "question": "查泰诺普通型的标签警示。"
+  },
+  {
+    "id": "D06",
+    "category": "lookup",
+    "question": "给我 Nasacort Allergy 24HR 的先咨询说明。"
+  },
+  {
+    "id": "D07",
+    "category": "compare",
+    "question": "对比 Pepto Bismol 和 Imodium A-D 的活性成分有无重合。"
+  },
+  {
+    "id": "D08",
+    "category": "symptom",
+    "question": "看咳嗽对应哪些入库标签。"
+  },
+  {
+    "id": "D09",
+    "category": "lookup",
+    "question": "查 Senokot 的活性成分原文。"
+  },
+  {
+    "id": "D10",
+    "category": "symptom",
+    "question": "皮肤轻微刺激可以查到哪些标签用途？"
+  },
+  {
+    "id": "D11",
+    "category": "insufficient",
+    "question": "帮我查一个未收录商品 Dristan 的剂量栏。"
+  },
+  {
+    "id": "D12",
+    "category": "lookup",
+    "question": "查 Tylenol Extra Strength 标签原文关于合用的警示。"
+  }
+]

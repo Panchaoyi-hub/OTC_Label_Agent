@@ -1,0 +1,104 @@
+{
+  "spl_product_data_elements": [
+    "Afrin Original Oxymetazoline hydrochloride SODIUM PHOSPHATE, DIBASIC SODIUM PHOSPHATE, MONOBASIC OXYMETAZOLINE HYDROCHLORIDE OXYMETAZOLINE EDETATE DISODIUM BENZALKONIUM CHLORIDE POLYETHYLENE GLYCOL, UNSPECIFIED POVIDONE PROPYLENE GLYCOL WATER"
+  ],
+  "spl_unclassified_section": [
+    "Drug Facts"
+  ],
+  "active_ingredient": [
+    "Active ingredient Oxymetazoline hydrochloride 0.05%"
+  ],
+  "purpose": [
+    "Purpose Nasal decongestant"
+  ],
+  "indications_and_usage": [
+    "Uses temporarily relieves nasal congestion due to: common cold hay fever upper respiratory allergies temporarily relieves sinus congestion and pressure shrinks swollen nasal membranes so you can breathe more freely"
+  ],
+  "warnings": [
+    "Warnings Ask a doctor before use if you have heart disease high blood pressure diabetes thyroid disease trouble urinating due to an enlarged prostate gland When using this product do not use more than directed do not use for more than 3 days. Use only as directed. Frequent or prolonged use may cause nasal congestion to recur or worsen. temporary discomfort such as burning, stinging, sneezing or an increase in nasal discharge may occur use of this container by more than one person may spread infection Stop use and ask a doctor if symptoms persist If pregnant or breast-feeding , ask a health professional before use. Keep out of reach of children. If swallowed, get medical help or contact a Poison Control Center right away."
+  ],
+  "ask_doctor": [
+    "Ask a doctor before use if you have heart disease high blood pressure diabetes thyroid disease trouble urinating due to an enlarged prostate gland"
+  ],
+  "when_using": [
+    "When using this product do not use more than directed do not use for more than 3 days. Use only as directed. Frequent or prolonged use may cause nasal congestion to recur or worsen. temporary discomfort such as burning, stinging, sneezing or an increase in nasal discharge may occur use of this container by more than one person may spread infection"
+  ],
+  "stop_use": [
+    "Stop use and ask a doctor if symptoms persist"
+  ],
+  "pregnancy_or_breast_feeding": [
+    "If pregnant or breast-feeding , ask a health professional before use."
+  ],
+  "keep_out_of_reach_of_children": [
+    "Keep out of reach of children. If swallowed, get medical help or contact a Poison Control Center right away."
+  ],
+  "dosage_and_administration": [
+    "Directions adults and children 6 to under 12 years of age (with adult supervision): 2 or 3 sprays in each nostril not more often than every 10 to 12 hours. Do not exceed 2 doses in any 24-hour period. children under 6 years of age: ask a doctor. To spray, squeeze bottle quickly and firmly. Do not tilt head backward while spraying. Wipe nozzle clean after use."
+  ],
+  "storage_and_handling": [
+    "Other information store between 20° to 25°C (68° to 77°F) retain carton for future reference on full labeling"
+  ],
+  "inactive_ingredient": [
+    "Inactive ingredients benzalkonium chloride solution, edetate disodium, polyethylene glycol, povidone, propylene glycol, purified water, sodium phosphate dibasic, sodium phosphate monobasic"
+  ],
+  "questions": [
+    "Questions or comments? Call 1-800-317-2165"
+  ],
+  "package_label_principal_display_panel": [
+    "PRINCIPAL DISPLAY PANEL - 15 mL Bottle Carton Afrin ® Oxymetazoline HCl Nasal Solution-Nasal Decongestant Original NASAL SPRAY Fast, Powerful Congestion Relief Colds • Allergies up to 12 Hour Relief Maximum Strength #1 Doctor & Pharmacist Recommended Brand 1/2 FL OZ (15 mL) 11523-1167"
+  ],
+  "set_id": "89c165ba-3ad5-49b5-a5bb-423dc8e15bad",
+  "id": "452362c1-c953-c5d7-e063-6294a90ad7c4",
+  "effective_time": "20251204",
+  "version": "12",
+  "openfda": {
+    "application_number": [
+      "M012"
+    ],
+    "brand_name": [
+      "Afrin Original"
+    ],
+    "generic_name": [
+      "OXYMETAZOLINE HYDROCHLORIDE"
+    ],
+    "manufacturer_name": [
+      "Bayer HealthCare LLC."
+    ],
+    "product_ndc": [
+      "11523-1167"
+    ],
+    "product_type": [
+      "HUMAN OTC DRUG"
+    ],
+    "route": [
+      "NASAL"
+    ],
+    "substance_name": [
+      "OXYMETAZOLINE HYDROCHLORIDE"
+    ],
+    "rxcui": [
+      "1000990",
+      "1000992"
+    ],
+    "spl_id": [
+      "452362c1-c953-c5d7-e063-6294a90ad7c4"
+    ],
+    "spl_set_id": [
+      "89c165ba-3ad5-49b5-a5bb-423dc8e15bad"
+    ],
+    "package_ndc": [
+      "11523-1167-2",
+      "11523-1167-3",
+      "11523-1167-4",
+      "11523-1167-5",
+      "11523-1167-6",
+      "11523-1167-1"
+    ],
+    "is_original_packager": [
+      true
+    ],
+    "unii": [
+      "K89MJ0S5VY"
+    ]
+  }
+}

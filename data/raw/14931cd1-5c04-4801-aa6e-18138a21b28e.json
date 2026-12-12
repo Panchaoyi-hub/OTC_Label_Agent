@@ -1,0 +1,121 @@
+{
+  "spl_product_data_elements": [
+    "Mucinex Guaifenesin CARBOMER HOMOPOLYMER TYPE B (ALLYL PENTAERYTHRITOL CROSSLINKED) FD&C BLUE NO. 1 ALUMINUM OXIDE HYPROMELLOSE, UNSPECIFIED MAGNESIUM STEARATE MICROCRYSTALLINE CELLULOSE SODIUM STARCH GLYCOLATE TYPE A POTATO GUAIFENESIN GUAIFENESIN blue and white Mucinex;600"
+  ],
+  "spl_unclassified_section": [
+    "Drug Facts",
+    "Dist. by: RB Health (US) Parsippany, NJ 07054-0224 Made in England"
+  ],
+  "active_ingredient": [
+    "Active ingredient (in each extended-release bi-layer tablet) Guaifenesin 600 mg"
+  ],
+  "purpose": [
+    "Purpose Expectorant"
+  ],
+  "indications_and_usage": [
+    "Uses helps loosen phlegm (mucus) and thin bronchial secretions to rid the bronchial passageways of bothersome mucus and make coughs more productive"
+  ],
+  "warnings": [
+    "Warnings Do not use for children under 12 years of age Ask a doctor before use if you have persistent or chronic cough such as occurs with smoking, asthma, chronic bronchitis, or emphysema cough accompanied by too much phlegm (mucus) Stop use and ask a doctor if cough lasts more than 7 days, comes back, or occurs with fever, rash, or persistent headache. These could be signs of a serious illness. If pregnant or breast-feeding, ask a health professional before use. Keep out of reach of children. In case of overdose, get medical help or contact a Poison Control Center right away."
+  ],
+  "do_not_use": [
+    "Do not use for children under 12 years of age"
+  ],
+  "ask_doctor": [
+    "Ask a doctor before use if you have persistent or chronic cough such as occurs with smoking, asthma, chronic bronchitis, or emphysema cough accompanied by too much phlegm (mucus)"
+  ],
+  "stop_use": [
+    "Stop use and ask a doctor if cough lasts more than 7 days, comes back, or occurs with fever, rash, or persistent headache. These could be signs of a serious illness."
+  ],
+  "pregnancy_or_breast_feeding": [
+    "If pregnant or breast-feeding, ask a health professional before use."
+  ],
+  "keep_out_of_reach_of_children": [
+    "Keep out of reach of children. In case of overdose, get medical help or contact a Poison Control Center right away."
+  ],
+  "dosage_and_administration": [
+    "Directions do not crush, chew, or break tablet take with a full glass of water this product can be administered without regard for the timing of meals adults and children 12 years of age and over: 1 or 2 tablets every 12 hours. Do not exceed 4 tablets in 24 hours. children under 12 years of age: do not use"
+  ],
+  "storage_and_handling": [
+    "Other information store at 20-25°C (68-77°F)"
+  ],
+  "inactive_ingredient": [
+    "Inactive ingredients carbomer homopolymer type B; FD&C blue #1 aluminum lake; hypromellose, USP; magnesium stearate, NF; microcrystalline cellulose, NF; sodium starch glycolate, NF"
+  ],
+  "questions": [
+    "Questions? 1-866-MUCINEX (1-866-682-4639) You may also report side effects to this phone number."
+  ],
+  "how_supplied": [
+    "HOW SUPPLIED Guaifenesin Extended-Release Bi-Layer Tablets 600 mg NDC 63629-7115-1: 30 Tablets in a Bottle NDC 63629-7115-2: 20 Tablets in a Bottle NDC 63629-7115-3: 60 Tablets in a Bottle NDC 63629-7115-4: 40 Tablets in a Bottle NDC 63629-7115-5: 14 Tablets in a Bottle Repackaged/Relabeled by: Bryant Ranch Prepack, Inc. Burbank, CA 91504"
+  ],
+  "package_label_principal_display_panel": [
+    "Guaifenesin Extended-Release Bi-Layer Tablets 600 mg Label"
+  ],
+  "set_id": "a898b584-e17e-45c4-8a28-9f686b95dca0",
+  "id": "14931cd1-5c04-4801-aa6e-18138a21b28e",
+  "effective_time": "20260629",
+  "version": "12",
+  "openfda": {
+    "application_number": [
+      "NDA021282"
+    ],
+    "brand_name": [
+      "Mucinex"
+    ],
+    "generic_name": [
+      "GUAIFENESIN"
+    ],
+    "manufacturer_name": [
+      "Bryant Ranch Prepack"
+    ],
+    "product_ndc": [
+      "63629-7115"
+    ],
+    "product_type": [
+      "HUMAN OTC DRUG"
+    ],
+    "route": [
+      "ORAL"
+    ],
+    "substance_name": [
+      "GUAIFENESIN"
+    ],
+    "rxcui": [
+      "636522",
+      "891301"
+    ],
+    "spl_id": [
+      "14931cd1-5c04-4801-aa6e-18138a21b28e"
+    ],
+    "spl_set_id": [
+      "a898b584-e17e-45c4-8a28-9f686b95dca0"
+    ],
+    "package_ndc": [
+      "63629-7115-1",
+      "63629-7115-2",
+      "63629-7115-3",
+      "63629-7115-4",
+      "63629-7115-5",
+      "63629-7115-6",
+      "63629-7115-7"
+    ],
+    "original_packager_product_ndc": [
+      "63824-008"
+    ],
+    "nui": [
+      "N0000193956",
+      "N0000008867",
+      "N0000009560"
+    ],
+    "pharm_class_epc": [
+      "Expectorant [EPC]"
+    ],
+    "pharm_class_pe": [
+      "Decreased Respiratory Secretion Viscosity [PE]",
+      "Increased Respiratory Secretions [PE]"
+    ],
+    "unii": [
+      "495W7451VQ"
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "spl_product_data_elements": [
+    "Senokot standardized senna concentrate SENNOSIDES SENNOSIDES CROSCARMELLOSE SODIUM HYPROMELLOSE, UNSPECIFIED LACTOSE, UNSPECIFIED FORM MAGNESIUM STEARATE MICROCRYSTALLINE CELLULOSE TARTARIC ACID DIBASIC CALCIUM PHOSPHATE DIHYDRATE LIGHT MINERAL OIL TALC STEARIC ACID Light Brown X 36 Tablets Carton Carton 12 Tablets Label 36 72ct front 72ct rear 60 Tablets Carton 60ct front 60ct rear"
+  ],
+  "active_ingredient": [
+    "Active ingredient (in each tablet) Sennosides 17.2 mg"
+  ],
+  "purpose": [
+    "Purpose Laxative"
+  ],
+  "indications_and_usage": [
+    "Uses relieves occasional constipation (irregularity) generally causes bowel movement in 6-12 hours"
+  ],
+  "warnings": [
+    "Warnings Do not use laxative products for longer than 1 week unless directed by a doctor"
+  ],
+  "ask_doctor": [
+    "Ask a doctor before use if you have stomach pain nausea vomiting noticed a sudden change in bowel movements that continuesover a period of 2 weeks"
+  ],
+  "stop_use": [
+    "Stop Use Stop use and ask a doctor if you have rectal bleeding or fail to have a bowel movement after use of a laxative. These may indicate a serious condition."
+  ],
+  "pregnancy_or_breast_feeding": [
+    "Pregnancy or Breast Feeding If pregnant or breast-feeding, ask a health professional before use."
+  ],
+  "keep_out_of_reach_of_children": [
+    "Keep Out of Reach of Children In case of overdose, get medical help or contact a Poison Control Center right away."
+  ],
+  "dosage_and_administration": [
+    "Directions take preferably at bedtime or as directed by a doctor"
+  ],
+  "dosage_forms_and_strengths": [
+    "Dosage Forms & Strengths age startingdosage maximumdosage adults and children 12 yearsof age and over 1 tablet once a day 2 tablets twice aday children 6 to under 12 years ½ tablet once a day 1 tablet twice aday children under 6 ask a doctor ask a doctor"
+  ],
+  "dosage_forms_and_strengths_table": [
+    "<table ID=\"t18333882\" border=\"1\" width=\"70%\"> <colgroup> <col/> <col/> <col/> </colgroup> <tbody> <tr> <td align=\"center\" styleCode=\"Toprule Botrule Rrule Lrule\"> <content styleCode=\"bold\">age</content> </td> <td align=\"center\" styleCode=\"Toprule Botrule Rrule Lrule\"> <content styleCode=\"bold\">startingdosage</content> </td> <td align=\"center\" styleCode=\"Toprule Botrule Rrule Lrule\"> <content styleCode=\"bold\">maximumdosage</content> </td> </tr> <tr> <td styleCode=\"Toprule Botrule Rrule Lrule\">adults and children 12 yearsof age and over</td> <td styleCode=\"Toprule Botrule Rrule Lrule\">1 tablet once a day</td> <td styleCode=\"Toprule Botrule Rrule Lrule\">2 tablets twice aday</td> </tr> <tr> <td styleCode=\"Toprule Botrule Rrule Lrule\">children 6 to under 12 years</td> <td styleCode=\"Toprule Botrule Rrule Lrule\">&#xBD; tablet once a day</td> <td styleCode=\"Toprule Botrule Rrule Lrule\">1 tablet twice aday</td> </tr> <tr> <td styleCode=\"Toprule Botrule Rrule Lrule\">children under 6 </td> <td styleCode=\"Toprule Botrule Rrule Lrule\">ask a doctor</td> <td styleCode=\"Toprule Botrule Rrule Lrule\">ask a doctor</td> </tr> </tbody> </table>"
+  ],
+  "other_safety_information": [
+    "Other Information each tablet contains: calcium 20mg store at 25°C (75°F); excursions permitted between 15°-30°C (59°-86°F)."
+  ],
+  "inactive_ingredient": [
+    "Inactive Ingredients croscarmellose sodium, dicalcium phosphate, hypromellose, lactose, magnesium stearate, microcrystalline cellulose, mineral oil, stearic acid, talc, tartaric acid"
+  ],
+  "package_label_principal_display_panel": [
+    "PACKAGE LABEL.PRINCIPAL DISPLAY PANEL Senokot ® Extra Strength 36 Tablets Carton Senokot ® Extra Strength 12 Tablets Carton Senokot ® Extra Strength 36 Tablets Label Senokot ® Extra Strength 60 Tablets Carton Senokot ® Standardized Senna Concentrate, 17.2mg Extra Strength Natural vegetable l axative Ingredient 60 Tablets DO NOT USE IF SEAL UNDER CAP IS MISSING OR DAMAGED. A0626 LOT: EXP: R54961 Dist. by: Atlantis Consumer Healthcare Inc. Bridgewater, NJ 08807 USA Questions? 1-833-288-2684 www.senokot.com ©2026 Atlantis Consumer Healthcare Inc. Senokot ® Standardized Senna Concentrate, 17.2mg Extra Strength Natural vegetable l axative Ingredient 72 Tablets DO NOT USE IF SEAL UNDER CAP IS MISSING OR DAMAGED. A0725 LOT: EXP: R54038 Dist. by: Atlantis Consumer Healthcare Inc. Bridgewater, NJ 08807 USA Questions? 1-833-288-2684 www.senokot.com ©2025 Atlantis Consumer Healthcare Inc."
+  ],
+  "set_id": "d5bf67e5-82c6-edbf-e9ec-e027fdd47c84",
+  "id": "ad675a34-6aad-43d0-b91d-7addb9e7cb4d",
+  "effective_time": "20261103",
+  "version": "12",
+  "openfda": {
+    "application_number": [
+      "M007"
+    ],
+    "brand_name": [
+      "Senokot"
+    ],
+    "generic_name": [
+      "STANDARDIZED SENNA CONCENTRATE"
+    ],
+    "manufacturer_name": [
+      "Atlantis Consumer Healthcare, Inc."
+    ],
+    "product_ndc": [
+      "67618-120"
+    ],
+    "product_type": [
+      "HUMAN OTC DRUG"
+    ],
+    "route": [
+      "ORAL"
+    ],
+    "substance_name": [
+      "SENNOSIDES"
+    ],
+    "rxcui": [
+      "602802",
+      "1039965"
+    ],
+    "spl_id": [
+      "ad675a34-6aad-43d0-b91d-7addb9e7cb4d"
+    ],
+    "spl_set_id": [
+      "d5bf67e5-82c6-edbf-e9ec-e027fdd47c84"
+    ],
+    "package_ndc": [
+      "67618-120-12",
+      "67618-120-36",
+      "67618-120-06",
+      "67618-120-72",
+      "67618-120-60",
+      "67618-120-73"
+    ],
+    "is_original_packager": [
+      true
+    ],
+    "upc": [
+      "0367618120125",
+      "0367618120064"
+    ],
+    "unii": [
+      "3FYP5M0IJX"
+    ]
+  }
+}

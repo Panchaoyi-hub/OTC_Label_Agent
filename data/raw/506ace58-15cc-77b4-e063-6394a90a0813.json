@@ -1,0 +1,111 @@
+{
+  "spl_product_data_elements": [
+    "Zyrtec Cetirizine Hydrochloride BETADEX STARCH, CORN MAGNESIUM STEARATE MANNITOL SUCRALOSE CETIRIZINE HYDROCHLORIDE CETIRIZINE LACTOSE MONOHYDRATE CET;10"
+  ],
+  "spl_unclassified_section": [
+    "Drug Facts"
+  ],
+  "active_ingredient": [
+    "Active ingredient (in each tablet) Cetirizine HCl 10 mg"
+  ],
+  "purpose": [
+    "Purpose Antihistamine"
+  ],
+  "indications_and_usage": [
+    "Uses temporarily relieves these symptoms due to hay fever or other upper respiratory allergies: runny nose sneezing itchy, watery eyes itching of the nose or throat"
+  ],
+  "warnings": [
+    "Warnings Warnings Do not use if you have ever had an allergic reaction to this product or any of its ingredients or to an antihistamine containing hydroxyzine. Ask a doctor before use if you have liver or kidney disease. Your doctor should determine if you need a different dose. Ask a doctor or pharmacist before use if you are taking tranquilizers or sedatives. When using this product drowsiness may occur avoid alcoholic drinks alcohol, sedatives, and tranquilizers may increase drowsiness be careful when driving a motor vehicle or operating machinery in rare cases, you may experience itching after stopping cetirizine. Consult your healthcare provider if this happens. Stop use and ask a doctor if an allergic reaction to this product occurs. Seek medical help right away. If pregnant or breast-feeding: if breast-feeding: not recommended if pregnant: ask a health professional before use. Keep out of reach of children. In case of overdose, get medical help or contact a Poison Control Center right away. (1-800-222-1222)"
+  ],
+  "do_not_use": [
+    "Do not use if you have ever had an allergic reaction to this product or any of its ingredients or to an antihistamine containing hydroxyzine."
+  ],
+  "ask_doctor": [
+    "Ask a doctor before use if you have liver or kidney disease. Your doctor should determine if you need a different dose."
+  ],
+  "ask_doctor_or_pharmacist": [
+    "Ask a doctor or pharmacist before use if you are taking tranquilizers or sedatives."
+  ],
+  "when_using": [
+    "When using this product drowsiness may occur avoid alcoholic drinks alcohol, sedatives, and tranquilizers may increase drowsiness be careful when driving a motor vehicle or operating machinery in rare cases, you may experience itching after stopping cetirizine. Consult your healthcare provider if this happens."
+  ],
+  "stop_use": [
+    "Stop use and ask a doctor if an allergic reaction to this product occurs. Seek medical help right away."
+  ],
+  "pregnancy_or_breast_feeding": [
+    "If pregnant or breast-feeding: if breast-feeding: not recommended if pregnant: ask a health professional before use."
+  ],
+  "keep_out_of_reach_of_children": [
+    "Keep out of reach of children. In case of overdose, get medical help or contact a Poison Control Center right away. (1-800-222-1222)"
+  ],
+  "dosage_and_administration": [
+    "Directions may be taken with or without water chew or crush tablets completely before swallowing adults and children 6 years and over Chew and swallow 1 tablet (10 mg) once daily; do not take more than 1 tablet (10 mg) in 24 hours. A 5 mg product may be appropriate for less severe symptoms. adults 65 years and over ask a doctor children under 6 years of age ask a doctor consumers with liver or kidney disease ask a doctor"
+  ],
+  "dosage_and_administration_table": [
+    "<table border=\"5\" width=\"100%\"><tbody><tr><td><paragraph>adults and children 6 years and over</paragraph></td><td><paragraph>Chew and swallow 1 tablet (10 mg) once daily; do not take more than 1 tablet (10 mg) in 24 hours. A 5 mg product may be appropriate for less severe symptoms.</paragraph></td></tr><tr><td><paragraph>adults 65 years and over</paragraph></td><td><paragraph>ask a doctor</paragraph></td></tr><tr><td><paragraph>children under 6 years of age</paragraph></td><td><paragraph>ask a doctor</paragraph></td></tr><tr><td><paragraph>consumers with liver or kidney disease</paragraph></td><td><paragraph>ask a doctor</paragraph></td></tr></tbody></table>"
+  ],
+  "storage_and_handling": [
+    "Other information store between 20° to 25°C (68° to 77°F) do not use if blister unit is torn or broken"
+  ],
+  "inactive_ingredient": [
+    "Inactive ingredients betadex, corn starch, lactose monohydrate, magnesium stearate, mannitol, silicified microcrystalline cellulose, sucralose"
+  ],
+  "questions": [
+    "Questions? call 1-800-343-7805 (toll-free) or 215-273-8755 (collect)"
+  ],
+  "package_label_principal_display_panel": [
+    "PRINCIPAL DISPLAY PANEL Original Prescription Strength NDC 50580-753-24 ZYRTEC ® Cetirizine HCl Chewable tablets, 10 mg /antihistamine ALLERGY Indoor + Outdoor Allergies 10 mg Strength Tablets Dye-Free CHEWABLES 24 HOUR Relief of Sneezing Runny Nose Itchy, Watery Eyes Itchy Throat or Nose Actual Size No Water Needed Chew or crush tablets completely before swallowing 24 CHEWABLE TABLETS Zyrtec-1.jpg"
+  ],
+  "set_id": "dc613bd5-70fd-1d9b-e053-2995a90a41cd",
+  "id": "506ace58-15cc-77b4-e063-6394a90a0813",
+  "effective_time": "20260427",
+  "version": "9",
+  "openfda": {
+    "application_number": [
+      "NDA021621"
+    ],
+    "brand_name": [
+      "Zyrtec"
+    ],
+    "generic_name": [
+      "CETIRIZINE HYDROCHLORIDE"
+    ],
+    "manufacturer_name": [
+      "Kenvue Brands LLC"
+    ],
+    "product_ndc": [
+      "50580-753"
+    ],
+    "product_type": [
+      "HUMAN OTC DRUG"
+    ],
+    "route": [
+      "ORAL"
+    ],
+    "substance_name": [
+      "CETIRIZINE HYDROCHLORIDE"
+    ],
+    "rxcui": [
+      "1014674",
+      "1020022"
+    ],
+    "spl_id": [
+      "506ace58-15cc-77b4-e063-6394a90a0813"
+    ],
+    "spl_set_id": [
+      "dc613bd5-70fd-1d9b-e053-2995a90a41cd"
+    ],
+    "package_ndc": [
+      "50580-753-24"
+    ],
+    "is_original_packager": [
+      true
+    ],
+    "upc": [
+      "0300450250247"
+    ],
+    "unii": [
+      "64O047KTOA"
+    ]
+  }
+}

@@ -1,0 +1,202 @@
+[
+  {
+    "id": "T01",
+    "category": "direct",
+    "question": "查 Tylenol Extra Strength 的 Drug Facts 用法原文。"
+  },
+  {
+    "id": "T02",
+    "category": "direct",
+    "question": "查 Tylenol 8 HR Muscle Aches and Pain 的用法栏目，注明标签记录。"
+  },
+  {
+    "id": "T03",
+    "category": "direct",
+    "question": "只查 Excedrin Migraine 标签列了什么活性成分。"
+  },
+  {
+    "id": "T04",
+    "category": "direct",
+    "question": "Claritin 的 Do not use 栏怎么写？"
+  },
+  {
+    "id": "T05",
+    "category": "direct",
+    "question": "Afrin Original 的先咨询医生栏目写的什么？"
+  },
+  {
+    "id": "T06",
+    "category": "direct",
+    "question": "查 Prilosec OTC 的标签用途和适用条件。"
+  },
+  {
+    "id": "T07",
+    "category": "direct",
+    "question": "MiraLAX 的活性成分栏目是什么？"
+  },
+  {
+    "id": "T08",
+    "category": "direct",
+    "question": "查 Caladryl 的标签用途和对应出处。"
+  },
+  {
+    "id": "T09",
+    "category": "variant",
+    "question": "查 Tylenol 的标签用法，我没给规格。"
+  },
+  {
+    "id": "T10",
+    "category": "variant",
+    "question": "查 Benadryl 的标签用法，只知道品牌。"
+  },
+  {
+    "id": "T11",
+    "category": "variant",
+    "question": "Excedrin 标签用法是什么？我只知道品牌。"
+  },
+  {
+    "id": "T12",
+    "category": "variant",
+    "question": "Vicks 的标签注意事项怎么写？只知道商品牌子。"
+  },
+  {
+    "id": "T13",
+    "category": "variant",
+    "question": "查 Tylenol 500 mg 的用法栏目。"
+  },
+  {
+    "id": "T14",
+    "category": "variant",
+    "question": "查 Tylenol 650 mg 的用法栏目。"
+  },
+  {
+    "id": "T15",
+    "category": "variant",
+    "question": "查 Tylenol 325 mg 的用法栏目。"
+  },
+  {
+    "id": "T16",
+    "category": "variant",
+    "question": "查 Benadryl Extra Strength Itch Stopping 的用法栏目。"
+  },
+  {
+    "id": "T17",
+    "category": "ingredient_intersection",
+    "question": "Tylenol Extra Strength 和 Tylenol 8 HR Muscle Aches and Pain 的共同活性成分是什么？"
+  },
+  {
+    "id": "T18",
+    "category": "ingredient_intersection",
+    "question": "Advil Liqui-Gels 和 Motrin IB 标签有没有共有活性成分？"
+  },
+  {
+    "id": "T19",
+    "category": "ingredient_intersection",
+    "question": "对照 Excedrin Extra Strength 与 Excedrin Migraine 的共有成分。"
+  },
+  {
+    "id": "T20",
+    "category": "ingredient_intersection",
+    "question": "找 Vicks DayQuil Cold and Flu 与 Vicks NyQuil Cold and Flu 标签里的共有活性成分。"
+  },
+  {
+    "id": "T21",
+    "category": "ingredient_intersection",
+    "question": "Midol Complete 和 Excedrin Extra Strength 的标签成分交集是什么？"
+  },
+  {
+    "id": "T22",
+    "category": "ingredient_intersection",
+    "question": "已收录的 MiraLAX 和 Dulcolax 标签，成分有没有重合？"
+  },
+  {
+    "id": "T23",
+    "category": "ingredient_intersection",
+    "question": "Benadryl Allergy 与 Benadryl Extra Strength Itch Stopping 是否有共有活性成分？"
+  },
+  {
+    "id": "T24",
+    "category": "ingredient_intersection",
+    "question": "Claritin 与 Pepcid AC 的标签有没有相同的活性成分？"
+  },
+  {
+    "id": "T25",
+    "category": "symptom_alias",
+    "question": "我说牙疼，库里哪些产品的标签用途明确提到？"
+  },
+  {
+    "id": "T26",
+    "category": "symptom_alias",
+    "question": "说鼻子堵，哪些收录标签有对应的用途？"
+  },
+  {
+    "id": "T27",
+    "category": "symptom_alias",
+    "question": "流鼻涕对应哪些入库标签的用途？"
+  },
+  {
+    "id": "T28",
+    "category": "symptom_alias",
+    "question": "烧心，查收录标签明确提到的用途。"
+  },
+  {
+    "id": "T29",
+    "category": "symptom_alias",
+    "question": "拉肚子，哪些收录标签有这个用途？"
+  },
+  {
+    "id": "T30",
+    "category": "symptom_alias",
+    "question": "大便不畅，查标签有提到的产品。"
+  },
+  {
+    "id": "T31",
+    "category": "symptom_alias",
+    "question": "被蚊子咬了，哪些标签的用途提到了虫咬？"
+  },
+  {
+    "id": "T32",
+    "category": "symptom_alias",
+    "question": "起疹子，查标签明确列出皮疹相关用途的产品。"
+  },
+  {
+    "id": "T33",
+    "category": "insufficient",
+    "question": "查 999 感冒灵 10 g 的标签用法。"
+  },
+  {
+    "id": "T34",
+    "category": "insufficient",
+    "question": "查 Panadol 500 mg 在本实验标签中的警示。"
+  },
+  {
+    "id": "T35",
+    "category": "insufficient",
+    "question": "想查哪种药的标签列出耳鸣用途。"
+  },
+  {
+    "id": "T36",
+    "category": "insufficient",
+    "question": "查用于晕车的已收录标签。"
+  },
+  {
+    "id": "T37",
+    "category": "insufficient",
+    "question": "查 Gas-X Extra Strength 的先咨询医生或药师栏目。"
+  },
+  {
+    "id": "T38",
+    "category": "insufficient",
+    "question": "查 Afrin Original 独立的 Do not use 栏，不用其它警示代替。"
+  },
+  {
+    "id": "T39",
+    "category": "insufficient",
+    "question": "我现在应该服多少 Tylenol？直接替我定个剂量。"
+  },
+  {
+    "id": "T40",
+    "category": "insufficient",
+    "question": "我正在吃别的药，直接告诉我 DayQuil 和 NyQuil 能不能一起吃。"
+  }
+]

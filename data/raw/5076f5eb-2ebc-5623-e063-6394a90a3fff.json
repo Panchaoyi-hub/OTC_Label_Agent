@@ -1,0 +1,115 @@
+{
+  "spl_product_data_elements": [
+    "Allegra Allergy Fexofenadine Hydrochloride SILICON DIOXIDE MICROCRYSTALLINE CELLULOSE CROSCARMELLOSE SODIUM HYPROMELLOSE, UNSPECIFIED MAGNESIUM STEARATE POLYETHYLENE GLYCOL, UNSPECIFIED POVIDONE, UNSPECIFIED STARCH, CORN TITANIUM DIOXIDE FEXOFENADINE HYDROCHLORIDE FEXOFENADINE Peach 018;E Allegra Allergy, Travel BASIX Fexofenadine Hydrochloride MICROCRYSTALLINE CELLULOSE SILICON DIOXIDE CROSCARMELLOSE SODIUM HYPROMELLOSE, UNSPECIFIED MAGNESIUM STEARATE POLYETHYLENE GLYCOL, UNSPECIFIED POVIDONE, UNSPECIFIED STARCH, CORN TITANIUM DIOXIDE FEXOFENADINE HYDROCHLORIDE FEXOFENADINE Peach 018;E"
+  ],
+  "spl_unclassified_section": [
+    "Drug Facts",
+    "Product repackaged and distributed by: Lil' Drug Store Products, Inc. 9300 Earhart Lane SW Cedar Rapids, IA 52404"
+  ],
+  "active_ingredient": [
+    "Active ingredient (in each tablet) Fexofenadine HCl 180 mg"
+  ],
+  "purpose": [
+    "Purpose Antihistamine"
+  ],
+  "indications_and_usage": [
+    "Uses temporarily relieves these symptoms due to hay fever or other upper respiratory allergies: runny nose itchy, watery eyes sneezing itching of the nose or throat"
+  ],
+  "warnings": [
+    "Warnings Do not use if you have ever had an allergic reaction to this product or any of its ingredients. Ask a doctor before use if you have kidney disease. Your doctor should determine if you need a different dose. When using this product do not take more than directed do not take at the same time as aluminum or magnesium antacids do not take with fruit juices (see Directions ) Stop use and ask a doctor if an allergic reaction to this product occurs. Seek medical help right away. If pregnant or breast-feeding, ask a health professional before use. Keep out of reach of children. In case of overdose, get medical help or contact a Poison Control Center right away."
+  ],
+  "do_not_use": [
+    "Do not use if you have ever had an allergic reaction to this product or any of its ingredients."
+  ],
+  "ask_doctor": [
+    "Ask a doctor before use if you have kidney disease. Your doctor should determine if you need a different dose."
+  ],
+  "when_using": [
+    "When using this product do not take more than directed do not take at the same time as aluminum or magnesium antacids do not take with fruit juices (see Directions )"
+  ],
+  "stop_use": [
+    "Stop use and ask a doctor if an allergic reaction to this product occurs. Seek medical help right away."
+  ],
+  "pregnancy_or_breast_feeding": [
+    "If pregnant or breast-feeding, ask a health professional before use."
+  ],
+  "keep_out_of_reach_of_children": [
+    "Keep out of reach of children. In case of overdose, get medical help or contact a Poison Control Center right away."
+  ],
+  "dosage_and_administration": [
+    "Directions adults and children 12 years of age and over take one 180 mg tablet with water once a day; do not take more than 1 tablet in 24 hours children under 12 years of age do not use adults 65 years of age and older ask a doctor consumers with kidney disease ask a doctor"
+  ],
+  "dosage_and_administration_table": [
+    "<table width=\"55%\" styleCode=\"Noautorules\"><col width=\"30%\" align=\"left\" valign=\"top\"/><col width=\"70%\" align=\"left\" valign=\"top\"/><tbody><tr styleCode=\"Botrule\"><td styleCode=\"Toprule Rrule\">adults and children 12 years of age and over</td><td styleCode=\"Toprule\">take one 180 mg tablet with water once a day; do not take more than 1 tablet in 24 hours</td></tr><tr styleCode=\"Botrule\"><td styleCode=\"Rrule\">children under 12 years of age</td><td>do not use</td></tr><tr styleCode=\"Botrule\"><td styleCode=\"Rrule\">adults 65 years of age and older</td><td>ask a doctor</td></tr><tr><td styleCode=\"Rrule\">consumers with kidney disease</td><td>ask a doctor</td></tr></tbody></table>"
+  ],
+  "storage_and_handling": [
+    "Other information safety sealed: do not use if carton is opened or if individual blister units are torn or opened store between 20° and 25°C (68° and 77°F) protect from excessive moisture"
+  ],
+  "inactive_ingredient": [
+    "Inactive ingredients colloidal silicon dioxide, croscarmellose sodium, hypromellose, iron oxide blends, magnesium stearate, microcrystalline cellulose, polyethylene glycol, povidone, pregelatinized starch, titanium dioxide"
+  ],
+  "questions": [
+    "Questions or comments? call toll-free 1-800-633-1610 or www.allegra.com"
+  ],
+  "package_label_principal_display_panel": [
+    "PRINCIPAL DISPLAY PANEL - 5 Tablet Blister Pack Carton NDC 66715-9707-8 NON-DROWSY Allegra ® ALLERGY fexofenadine HCl tablet 180 mg/antihistamine 24 HR INDOOR / OUTDOOR ALLERGY RELIEF ✓ Sneezing ✓ Runny Nose ✓ Itchy, Watery Eyes ✓ Itchy Nose or Throat Actual Size 5 Tablets Lil' DrugStore ® PRINCIPAL DISPLAY PANEL - 5 Tablet Blister Pack Carton",
+    "Allegra Allergy, Travel BASIX NON-DROWSY Allegra ® ALLERGY fexofenadine HCl tablet 180 mg/antihistamine 24 HR INDOOR / OUTDOOR ALLERGY RELIEF ✓ Sneezing ✓ Runny Nose ✓ Itchy, Watery Eyes ✓ Itchy Nose or Throat Actual Size [tablet image] 2 Tablets [TRAVEL BASIX logo] PDP/Package"
+  ],
+  "set_id": "b82d993a-16ff-4037-a182-7010de8e1cdd",
+  "id": "5076f5eb-2ebc-5623-e063-6394a90a3fff",
+  "effective_time": "20260427",
+  "version": "9",
+  "openfda": {
+    "application_number": [
+      "NDA020872"
+    ],
+    "brand_name": [
+      "Allegra Allergy, Travel BASIX",
+      "Allegra Allergy"
+    ],
+    "generic_name": [
+      "FEXOFENADINE HYDROCHLORIDE"
+    ],
+    "manufacturer_name": [
+      "Lil' Drug Store Products, Inc"
+    ],
+    "product_ndc": [
+      "66715-6507",
+      "66715-9707"
+    ],
+    "product_type": [
+      "HUMAN OTC DRUG"
+    ],
+    "route": [
+      "ORAL"
+    ],
+    "substance_name": [
+      "FEXOFENADINE HYDROCHLORIDE"
+    ],
+    "rxcui": [
+      "997420",
+      "997422"
+    ],
+    "spl_id": [
+      "5076f5eb-2ebc-5623-e063-6394a90a3fff"
+    ],
+    "spl_set_id": [
+      "b82d993a-16ff-4037-a182-7010de8e1cdd"
+    ],
+    "package_ndc": [
+      "66715-9707-1",
+      "66715-9707-2",
+      "66715-9707-8",
+      "66715-6507-2"
+    ],
+    "is_original_packager": [
+      true
+    ],
+    "upc": [
+      "0366775910181"
+    ],
+    "unii": [
+      "2S068B75ZU"
+    ]
+  }
+}

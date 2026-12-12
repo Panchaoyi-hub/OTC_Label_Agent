@@ -1,0 +1,2156 @@
+{
+  "schema_version": 1,
+  "ingredients": {
+    "acetaminophen": {
+      "name": "Acetaminophen",
+      "zh": "对乙酰氨基酚"
+    },
+    "ibuprofen": {
+      "name": "Ibuprofen"
+    },
+    "aspirin": {
+      "name": "Aspirin"
+    },
+    "caffeine": {
+      "name": "Caffeine"
+    },
+    "pyrilamine-maleate": {
+      "name": "Pyrilamine maleate"
+    },
+    "naproxen-sodium": {
+      "name": "Naproxen sodium"
+    },
+    "loratadine": {
+      "name": "Loratadine"
+    },
+    "cetirizine-hydrochloride": {
+      "name": "Cetirizine hydrochloride"
+    },
+    "fexofenadine-hydrochloride": {
+      "name": "Fexofenadine hydrochloride"
+    },
+    "diphenhydramine-hydrochloride": {
+      "name": "Diphenhydramine hydrochloride"
+    },
+    "oxymetazoline-hydrochloride": {
+      "name": "Oxymetazoline hydrochloride"
+    },
+    "guaifenesin": {
+      "name": "Guaifenesin"
+    },
+    "dextromethorphan-polistirex": {
+      "name": "Dextromethorphan polistirex"
+    },
+    "dextromethorphan-hydrobromide": {
+      "name": "Dextromethorphan hydrobromide"
+    },
+    "phenylephrine-hydrochloride": {
+      "name": "Phenylephrine hydrochloride"
+    },
+    "doxylamine-succinate": {
+      "name": "Doxylamine succinate"
+    },
+    "triamcinolone-acetonide": {
+      "name": "Triamcinolone acetonide"
+    },
+    "famotidine": {
+      "name": "Famotidine"
+    },
+    "omeprazole-magnesium": {
+      "name": "Omeprazole magnesium"
+    },
+    "esomeprazole-magnesium-trihydrate": {
+      "name": "Esomeprazole magnesium trihydrate"
+    },
+    "calcium-carbonate": {
+      "name": "Calcium carbonate"
+    },
+    "bismuth-subsalicylate": {
+      "name": "Bismuth subsalicylate"
+    },
+    "loperamide-hydrochloride": {
+      "name": "Loperamide hydrochloride"
+    },
+    "polyethylene-glycol-3350": {
+      "name": "Polyethylene glycol 3350"
+    },
+    "sennosides": {
+      "name": "Sennosides"
+    },
+    "simethicone": {
+      "name": "Simethicone"
+    },
+    "hydrocortisone": {
+      "name": "Hydrocortisone"
+    },
+    "calamine": {
+      "name": "Calamine"
+    },
+    "pramoxine-hydrochloride": {
+      "name": "Pramoxine hydrochloride"
+    },
+    "benzyl-alcohol": {
+      "name": "Benzyl alcohol"
+    },
+    "menthol": {
+      "name": "Menthol"
+    },
+    "zinc-oxide": {
+      "name": "Zinc oxide"
+    },
+    "aluminum-sulfate-tetradecahydrate": {
+      "name": "Aluminum sulfate tetradecahydrate"
+    },
+    "calcium-acetate-monohydrate": {
+      "name": "Calcium acetate monohydrate"
+    },
+    "camphor": {
+      "name": "Camphor"
+    }
+  },
+  "symptoms": {
+    "headache": [
+      "头痛",
+      [
+        "头痛",
+        "头疼",
+        "headache"
+      ],
+      "\\bheadaches?\\b"
+    ],
+    "toothache": [
+      "牙痛",
+      [
+        "牙痛",
+        "牙疼",
+        "toothache"
+      ],
+      "\\btoothach(?:es?)?\\b"
+    ],
+    "fever": [
+      "发热",
+      [
+        "发热",
+        "发烧",
+        "fever"
+      ],
+      "\\bfever\\b"
+    ],
+    "cough": [
+      "咳嗽",
+      [
+        "咳嗽",
+        "咳个不停",
+        "cough"
+      ],
+      "\\bcoughs?\\b"
+    ],
+    "nasal_congestion": [
+      "鼻塞",
+      [
+        "鼻塞",
+        "鼻子堵",
+        "鼻子不通气",
+        "nasal congestion"
+      ],
+      "\\bnasal congestion\\b"
+    ],
+    "runny_nose": [
+      "流涕",
+      [
+        "流涕",
+        "流鼻涕",
+        "runny nose"
+      ],
+      "\\brunny nose\\b"
+    ],
+    "heartburn": [
+      "胃灼热",
+      [
+        "胃灼热",
+        "烧心",
+        "heartburn"
+      ],
+      "\\bheartburn\\b"
+    ],
+    "diarrhea": [
+      "腹泻",
+      [
+        "腹泻",
+        "拉肚子",
+        "diarrhea"
+      ],
+      "\\bdiarrh(?:ea|oea)\\b"
+    ],
+    "constipation": [
+      "便秘",
+      [
+        "便秘",
+        "大便不畅",
+        "constipation"
+      ],
+      "\\bconstipation\\b"
+    ],
+    "insect_bites": [
+      "虫咬",
+      [
+        "虫咬",
+        "蚊虫叮咬",
+        "蚊子咬",
+        "insect bites"
+      ],
+      "\\binsect bites?\\b"
+    ],
+    "rash": [
+      "皮疹",
+      [
+        "皮疹",
+        "起疹子",
+        "rash"
+      ],
+      "\\brash(?:es)?\\b"
+    ],
+    "skin_irritation": [
+      "皮肤刺激",
+      [
+        "皮肤刺激",
+        "皮肤轻微刺激",
+        "skin irritation"
+      ],
+      "\\bskin irritations?\\b"
+    ]
+  },
+  "products": [
+    {
+      "id": "tylenol-extra-strength-500",
+      "name": "TYLENOL Extra Strength",
+      "group": "pain",
+      "form": "caplet",
+      "strength": "500 mg/caplet",
+      "aliases": [
+        "TYLENOL Extra Strength",
+        "Tylenol",
+        "Tylenol 500",
+        "Tylenol 500 mg",
+        "Tylenol 加强型 500 mg",
+        "泰诺",
+        "泰诺500毫克",
+        "泰诺加强型"
+      ],
+      "ingredient_ids": [
+        "acetaminophen"
+      ],
+      "symptom_evidence": {
+        "headache": 0,
+        "toothache": 0,
+        "fever": 0
+      },
+      "label_id": "53536dcd-8f52-e352-e063-6294a90aa943",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration",
+          "dosage_and_administration_table"
+        ],
+        "warnings": [
+          "warnings",
+          "do_not_use",
+          "ask_doctor",
+          "ask_doctor_or_pharmacist",
+          "stop_use",
+          "pregnancy_or_breast_feeding"
+        ],
+        "do_not_use": [
+          "do_not_use"
+        ],
+        "ask_professional": [
+          "ask_doctor",
+          "ask_doctor_or_pharmacist"
+        ],
+        "interactions": [
+          "ask_doctor_or_pharmacist",
+          "do_not_use",
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "tylenol-8hr-650",
+      "name": "TYLENOL 8 HR MUSCLE ACHES AND PAIN",
+      "group": "pain",
+      "form": "extended-release caplet",
+      "strength": "650 mg/caplet",
+      "aliases": [
+        "TYLENOL 8 HR MUSCLE ACHES AND PAIN",
+        "Tylenol",
+        "Tylenol 650",
+        "Tylenol 650 mg",
+        "Tylenol 缓释 650 mg",
+        "泰诺",
+        "泰诺650毫克",
+        "泰诺缓释"
+      ],
+      "ingredient_ids": [
+        "acetaminophen"
+      ],
+      "symptom_evidence": {
+        "headache": 0,
+        "toothache": 0,
+        "fever": 0
+      },
+      "label_id": "21acd9d2-84aa-3a95-e063-6394a90af438",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration",
+          "dosage_and_administration_table"
+        ],
+        "warnings": [
+          "warnings",
+          "do_not_use",
+          "ask_doctor",
+          "ask_doctor_or_pharmacist",
+          "stop_use",
+          "pregnancy_or_breast_feeding"
+        ],
+        "do_not_use": [
+          "do_not_use"
+        ],
+        "ask_professional": [
+          "ask_doctor",
+          "ask_doctor_or_pharmacist"
+        ],
+        "interactions": [
+          "ask_doctor_or_pharmacist",
+          "do_not_use",
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "tylenol-regular-325",
+      "name": "TYLENOL Regular Strength",
+      "group": "pain",
+      "form": "tablet",
+      "strength": "325 mg/tablet",
+      "aliases": [
+        "TYLENOL Regular Strength",
+        "Tylenol",
+        "Tylenol 325",
+        "Tylenol 325 mg",
+        "泰诺",
+        "泰诺325毫克",
+        "泰诺普通型"
+      ],
+      "ingredient_ids": [
+        "acetaminophen"
+      ],
+      "symptom_evidence": {
+        "headache": 0,
+        "toothache": 0,
+        "fever": 0
+      },
+      "label_id": "52cd19e4-a4b4-ecee-e063-6394a90ac33b",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration",
+          "dosage_and_administration_table"
+        ],
+        "warnings": [
+          "warnings",
+          "do_not_use",
+          "ask_doctor",
+          "ask_doctor_or_pharmacist",
+          "stop_use",
+          "pregnancy_or_breast_feeding"
+        ],
+        "do_not_use": [
+          "do_not_use"
+        ],
+        "ask_professional": [
+          "ask_doctor",
+          "ask_doctor_or_pharmacist"
+        ],
+        "interactions": [
+          "ask_doctor_or_pharmacist",
+          "do_not_use",
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "advil-liqui-gels-200",
+      "name": "Advil Liqui-Gels",
+      "group": "pain",
+      "form": "liquid-filled capsule",
+      "strength": "200 mg/capsule",
+      "aliases": [
+        "Advil",
+        "Advil Liqui-Gels"
+      ],
+      "ingredient_ids": [
+        "ibuprofen"
+      ],
+      "symptom_evidence": {
+        "headache": 0,
+        "toothache": 0,
+        "fever": 0
+      },
+      "label_id": "57c53bdc-fb89-a4d9-e063-6294a90a1bfb",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration"
+        ],
+        "warnings": [
+          "warnings",
+          "do_not_use",
+          "ask_doctor",
+          "ask_doctor_or_pharmacist",
+          "stop_use",
+          "pregnancy_or_breast_feeding"
+        ],
+        "do_not_use": [
+          "do_not_use"
+        ],
+        "ask_professional": [
+          "ask_doctor",
+          "ask_doctor_or_pharmacist"
+        ],
+        "interactions": [
+          "ask_doctor_or_pharmacist",
+          "do_not_use",
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "motrin-ib-200",
+      "name": "MOTRIN IB",
+      "group": "pain",
+      "form": "caplet",
+      "strength": "200 mg/caplet",
+      "aliases": [
+        "MOTRIN IB"
+      ],
+      "ingredient_ids": [
+        "ibuprofen"
+      ],
+      "symptom_evidence": {
+        "headache": 0,
+        "toothache": 0,
+        "fever": 0
+      },
+      "label_id": "43c8bb40-2da9-05a2-e063-6394a90ad6c5",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration",
+          "dosage_and_administration_table"
+        ],
+        "warnings": [
+          "warnings",
+          "do_not_use",
+          "ask_doctor",
+          "ask_doctor_or_pharmacist",
+          "stop_use",
+          "pregnancy_or_breast_feeding"
+        ],
+        "do_not_use": [
+          "do_not_use"
+        ],
+        "ask_professional": [
+          "ask_doctor",
+          "ask_doctor_or_pharmacist"
+        ],
+        "interactions": [
+          "ask_doctor_or_pharmacist",
+          "do_not_use",
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "bayer-genuine-aspirin-325",
+      "name": "Bayer Genuine Aspirin",
+      "group": "pain",
+      "form": "tablet",
+      "strength": "325 mg/tablet",
+      "aliases": [
+        "Bayer Genuine Aspirin"
+      ],
+      "ingredient_ids": [
+        "aspirin"
+      ],
+      "symptom_evidence": {
+        "headache": 0,
+        "toothache": 0,
+        "fever": 0
+      },
+      "label_id": "5e9ec336-f220-0968-e063-6294a90a15bd",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration"
+        ],
+        "warnings": [
+          "warnings",
+          "do_not_use",
+          "ask_doctor",
+          "ask_doctor_or_pharmacist",
+          "stop_use",
+          "pregnancy_or_breast_feeding"
+        ],
+        "do_not_use": [
+          "do_not_use"
+        ],
+        "ask_professional": [
+          "ask_doctor",
+          "ask_doctor_or_pharmacist"
+        ],
+        "interactions": [
+          "ask_doctor_or_pharmacist",
+          "do_not_use",
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "excedrin-extra-strength",
+      "name": "Excedrin Extra Strength, TRAVEL BASIX",
+      "group": "pain",
+      "form": "caplet",
+      "strength": "250 / 250 / 65 mg per caplet",
+      "aliases": [
+        "Excedrin Extra Strength",
+        "Excedrin Extra Strength, CVP HEALTH",
+        "Excedrin Extra Strength, TRAVEL BASIX"
+      ],
+      "ingredient_ids": [
+        "acetaminophen",
+        "aspirin",
+        "caffeine"
+      ],
+      "symptom_evidence": {
+        "headache": 0,
+        "toothache": 0
+      },
+      "label_id": "458c59d3-e231-99ac-e063-6394a90ac131",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration"
+        ],
+        "warnings": [
+          "warnings",
+          "do_not_use",
+          "ask_doctor",
+          "ask_doctor_or_pharmacist",
+          "stop_use",
+          "pregnancy_or_breast_feeding"
+        ],
+        "do_not_use": [
+          "do_not_use"
+        ],
+        "ask_professional": [
+          "ask_doctor",
+          "ask_doctor_or_pharmacist"
+        ],
+        "interactions": [
+          "ask_doctor_or_pharmacist",
+          "do_not_use",
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "excedrin-migraine",
+      "name": "Excedrin Migraine",
+      "group": "pain",
+      "form": "caplet",
+      "strength": "250 / 250 / 65 mg per caplet",
+      "aliases": [
+        "Excedrin Migraine"
+      ],
+      "ingredient_ids": [
+        "acetaminophen",
+        "aspirin",
+        "caffeine"
+      ],
+      "symptom_evidence": {},
+      "label_id": "5e9e9936-1c73-e9b3-e063-6394a90a53e7",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration"
+        ],
+        "warnings": [
+          "warnings",
+          "do_not_use",
+          "ask_doctor",
+          "ask_doctor_or_pharmacist",
+          "stop_use",
+          "pregnancy_or_breast_feeding"
+        ],
+        "do_not_use": [
+          "do_not_use"
+        ],
+        "ask_professional": [
+          "ask_doctor",
+          "ask_doctor_or_pharmacist"
+        ],
+        "interactions": [
+          "ask_doctor_or_pharmacist",
+          "do_not_use",
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "midol-complete",
+      "name": "Midol Complete",
+      "group": "pain",
+      "form": "caplet",
+      "strength": "500 / 60 / 15 mg per caplet",
+      "aliases": [
+        "Midol Complete"
+      ],
+      "ingredient_ids": [
+        "acetaminophen",
+        "caffeine",
+        "pyrilamine-maleate"
+      ],
+      "symptom_evidence": {
+        "headache": 0
+      },
+      "label_id": "55bc3945-3864-e797-e063-6394a90a2f87",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration"
+        ],
+        "warnings": [
+          "warnings",
+          "do_not_use",
+          "ask_doctor",
+          "ask_doctor_or_pharmacist",
+          "stop_use",
+          "pregnancy_or_breast_feeding"
+        ],
+        "do_not_use": [
+          "do_not_use"
+        ],
+        "ask_professional": [
+          "ask_doctor",
+          "ask_doctor_or_pharmacist"
+        ],
+        "interactions": [
+          "ask_doctor_or_pharmacist",
+          "do_not_use",
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "aleve-caplets-220",
+      "name": "Aleve Caplets",
+      "group": "pain",
+      "form": "caplet",
+      "strength": "220 mg/caplet",
+      "aliases": [
+        "Aleve",
+        "Aleve Caplets"
+      ],
+      "ingredient_ids": [
+        "naproxen-sodium"
+      ],
+      "symptom_evidence": {
+        "headache": 0,
+        "toothache": 0,
+        "fever": 0
+      },
+      "label_id": "55ba2a2e-a689-621b-e063-6294a90af1b2",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration",
+          "dosage_and_administration_table"
+        ],
+        "warnings": [
+          "warnings",
+          "do_not_use",
+          "ask_doctor",
+          "ask_doctor_or_pharmacist",
+          "stop_use",
+          "pregnancy_or_breast_feeding"
+        ],
+        "do_not_use": [
+          "do_not_use"
+        ],
+        "ask_professional": [
+          "ask_doctor",
+          "ask_doctor_or_pharmacist"
+        ],
+        "interactions": [
+          "ask_doctor_or_pharmacist",
+          "do_not_use",
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "claritin-10",
+      "name": "Claritin",
+      "group": "cold",
+      "form": "tablet",
+      "strength": "10 mg/tablet",
+      "aliases": [
+        "Claritin"
+      ],
+      "ingredient_ids": [
+        "loratadine"
+      ],
+      "symptom_evidence": {
+        "runny_nose": 0
+      },
+      "label_id": "46fe1007-0c18-a3ba-e063-6394a90a7b11",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration",
+          "dosage_and_administration_table"
+        ],
+        "warnings": [
+          "warnings",
+          "do_not_use",
+          "ask_doctor",
+          "stop_use",
+          "pregnancy_or_breast_feeding"
+        ],
+        "do_not_use": [
+          "do_not_use"
+        ],
+        "ask_professional": [
+          "ask_doctor"
+        ],
+        "interactions": [
+          "do_not_use",
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "zyrtec-10",
+      "name": "Zyrtec Chewables",
+      "group": "cold",
+      "form": "chewable tablet",
+      "strength": "10 mg/tablet",
+      "aliases": [
+        "Zyrtec"
+      ],
+      "ingredient_ids": [
+        "cetirizine-hydrochloride"
+      ],
+      "symptom_evidence": {
+        "runny_nose": 0
+      },
+      "label_id": "506ace58-15cc-77b4-e063-6394a90a0813",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration",
+          "dosage_and_administration_table"
+        ],
+        "warnings": [
+          "warnings",
+          "do_not_use",
+          "ask_doctor",
+          "ask_doctor_or_pharmacist",
+          "stop_use",
+          "pregnancy_or_breast_feeding"
+        ],
+        "do_not_use": [
+          "do_not_use"
+        ],
+        "ask_professional": [
+          "ask_doctor",
+          "ask_doctor_or_pharmacist"
+        ],
+        "interactions": [
+          "ask_doctor_or_pharmacist",
+          "do_not_use",
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "allegra-allergy-180",
+      "name": "Allegra Allergy, Travel BASIX",
+      "group": "cold",
+      "form": "tablet",
+      "strength": "180 mg/tablet",
+      "aliases": [
+        "Allegra Allergy",
+        "Allegra Allergy, Travel BASIX"
+      ],
+      "ingredient_ids": [
+        "fexofenadine-hydrochloride"
+      ],
+      "symptom_evidence": {
+        "runny_nose": 0
+      },
+      "label_id": "5076f5eb-2ebc-5623-e063-6394a90a3fff",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration",
+          "dosage_and_administration_table"
+        ],
+        "warnings": [
+          "warnings",
+          "do_not_use",
+          "ask_doctor",
+          "stop_use",
+          "pregnancy_or_breast_feeding"
+        ],
+        "do_not_use": [
+          "do_not_use"
+        ],
+        "ask_professional": [
+          "ask_doctor"
+        ],
+        "interactions": [
+          "do_not_use",
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "benadryl-allergy-25",
+      "name": "Benadryl Allergy",
+      "group": "cold",
+      "form": "tablet",
+      "strength": "25 mg/tablet",
+      "aliases": [
+        "Benadryl",
+        "Benadryl Allergy"
+      ],
+      "ingredient_ids": [
+        "diphenhydramine-hydrochloride"
+      ],
+      "symptom_evidence": {
+        "runny_nose": 0
+      },
+      "label_id": "43c8a290-73a2-52bb-e063-6294a90af527",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration",
+          "dosage_and_administration_table"
+        ],
+        "warnings": [
+          "warnings",
+          "do_not_use",
+          "ask_doctor",
+          "ask_doctor_or_pharmacist",
+          "pregnancy_or_breast_feeding"
+        ],
+        "do_not_use": [
+          "do_not_use"
+        ],
+        "ask_professional": [
+          "ask_doctor",
+          "ask_doctor_or_pharmacist"
+        ],
+        "interactions": [
+          "ask_doctor_or_pharmacist",
+          "do_not_use",
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "afrin-original",
+      "name": "Afrin Original",
+      "group": "cold",
+      "form": "nasal spray",
+      "strength": "0.05%",
+      "aliases": [
+        "Afrin Original"
+      ],
+      "ingredient_ids": [
+        "oxymetazoline-hydrochloride"
+      ],
+      "symptom_evidence": {
+        "nasal_congestion": 0
+      },
+      "label_id": "452362c1-c953-c5d7-e063-6294a90ad7c4",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration"
+        ],
+        "warnings": [
+          "warnings",
+          "ask_doctor",
+          "stop_use",
+          "pregnancy_or_breast_feeding"
+        ],
+        "do_not_use": [],
+        "ask_professional": [
+          "ask_doctor"
+        ],
+        "interactions": [
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "mucinex-600",
+      "name": "Mucinex",
+      "group": "cold",
+      "form": "extended-release tablet",
+      "strength": "600 mg/tablet",
+      "aliases": [
+        "Mucinex"
+      ],
+      "ingredient_ids": [
+        "guaifenesin"
+      ],
+      "symptom_evidence": {
+        "cough": 0
+      },
+      "label_id": "14931cd1-5c04-4801-aa6e-18138a21b28e",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration"
+        ],
+        "warnings": [
+          "warnings",
+          "do_not_use",
+          "ask_doctor",
+          "stop_use",
+          "pregnancy_or_breast_feeding"
+        ],
+        "do_not_use": [
+          "do_not_use"
+        ],
+        "ask_professional": [
+          "ask_doctor"
+        ],
+        "interactions": [
+          "do_not_use",
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "delsym-30",
+      "name": "Delsym",
+      "group": "cold",
+      "form": "extended-release oral suspension",
+      "strength": "30 mg/5 mL as HBr equivalent",
+      "aliases": [
+        "Delsym"
+      ],
+      "ingredient_ids": [
+        "dextromethorphan-polistirex"
+      ],
+      "symptom_evidence": {
+        "cough": 0
+      },
+      "label_id": "5b143305-ab62-63e0-e063-6294a90aed7d",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration",
+          "dosage_and_administration_table"
+        ],
+        "warnings": [
+          "warnings",
+          "do_not_use",
+          "ask_doctor",
+          "stop_use",
+          "pregnancy_or_breast_feeding"
+        ],
+        "do_not_use": [
+          "do_not_use"
+        ],
+        "ask_professional": [
+          "ask_doctor"
+        ],
+        "interactions": [
+          "do_not_use",
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "dayquil-cold-flu-liquid",
+      "name": "Vicks DayQuil Cold and Flu",
+      "group": "cold",
+      "form": "oral liquid",
+      "strength": "325 / 10 / 5 mg per 15 mL",
+      "aliases": [
+        "DayQuil",
+        "Vicks DayQuil Cold and Flu"
+      ],
+      "ingredient_ids": [
+        "acetaminophen",
+        "dextromethorphan-hydrobromide",
+        "phenylephrine-hydrochloride"
+      ],
+      "symptom_evidence": {
+        "headache": 0,
+        "fever": 0,
+        "cough": 0,
+        "nasal_congestion": 0
+      },
+      "label_id": "5d1b1eba-5eb5-b1eb-e063-6394a90a24b3",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration",
+          "dosage_and_administration_table"
+        ],
+        "warnings": [
+          "warnings",
+          "do_not_use",
+          "ask_doctor",
+          "ask_doctor_or_pharmacist",
+          "stop_use",
+          "pregnancy_or_breast_feeding"
+        ],
+        "do_not_use": [
+          "do_not_use"
+        ],
+        "ask_professional": [
+          "ask_doctor",
+          "ask_doctor_or_pharmacist"
+        ],
+        "interactions": [
+          "ask_doctor_or_pharmacist",
+          "do_not_use",
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "nyquil-cold-flu-liquid",
+      "name": "Vicks NyQuil Cold and Flu",
+      "group": "cold",
+      "form": "oral liquid",
+      "strength": "650 / 30 / 12.5 mg per 30 mL",
+      "aliases": [
+        "NyQuil",
+        "Vicks NyQuil Cold and Flu"
+      ],
+      "ingredient_ids": [
+        "acetaminophen",
+        "dextromethorphan-hydrobromide",
+        "doxylamine-succinate"
+      ],
+      "symptom_evidence": {
+        "headache": 0,
+        "fever": 0,
+        "cough": 0,
+        "runny_nose": 0
+      },
+      "label_id": "5d1adada-eb31-641b-e063-6394a90a4d3e",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration",
+          "dosage_and_administration_table"
+        ],
+        "warnings": [
+          "warnings",
+          "do_not_use",
+          "ask_doctor",
+          "ask_doctor_or_pharmacist",
+          "stop_use",
+          "pregnancy_or_breast_feeding"
+        ],
+        "do_not_use": [
+          "do_not_use"
+        ],
+        "ask_professional": [
+          "ask_doctor",
+          "ask_doctor_or_pharmacist"
+        ],
+        "interactions": [
+          "ask_doctor_or_pharmacist",
+          "do_not_use",
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "nasacort-allergy-24hr",
+      "name": "Nasacort Allergy 24HR",
+      "group": "cold",
+      "form": "nasal spray",
+      "strength": "55 mcg/spray",
+      "aliases": [
+        "Nasacort Allergy 24HR"
+      ],
+      "ingredient_ids": [
+        "triamcinolone-acetonide"
+      ],
+      "symptom_evidence": {
+        "nasal_congestion": 0,
+        "runny_nose": 0
+      },
+      "label_id": "153d24d7-d4ba-4bde-b379-6c0244482738",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration",
+          "dosage_and_administration_table"
+        ],
+        "warnings": [
+          "warnings",
+          "do_not_use",
+          "ask_doctor",
+          "stop_use",
+          "pregnancy_or_breast_feeding"
+        ],
+        "do_not_use": [
+          "do_not_use"
+        ],
+        "ask_professional": [
+          "ask_doctor"
+        ],
+        "interactions": [
+          "do_not_use",
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "pepcid-ac-20",
+      "name": "Pepcid AC",
+      "group": "digestive",
+      "form": "tablet",
+      "strength": "20 mg/tablet",
+      "aliases": [
+        "Pepcid",
+        "Pepcid AC",
+        "Pepcid AC 20 mg"
+      ],
+      "ingredient_ids": [
+        "famotidine"
+      ],
+      "symptom_evidence": {
+        "heartburn": 0
+      },
+      "label_id": "0e8487fc-3e0e-bbfc-e063-6394a90a3073",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration"
+        ],
+        "warnings": [
+          "warnings",
+          "do_not_use",
+          "ask_doctor",
+          "ask_doctor_or_pharmacist",
+          "stop_use",
+          "pregnancy_or_breast_feeding"
+        ],
+        "do_not_use": [
+          "do_not_use"
+        ],
+        "ask_professional": [
+          "ask_doctor",
+          "ask_doctor_or_pharmacist"
+        ],
+        "interactions": [
+          "ask_doctor_or_pharmacist",
+          "do_not_use",
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "prilosec-otc-20",
+      "name": "Prilosec OTC",
+      "group": "digestive",
+      "form": "delayed-release tablet",
+      "strength": "20 mg/tablet as omeprazole",
+      "aliases": [
+        "Prilosec OTC"
+      ],
+      "ingredient_ids": [
+        "omeprazole-magnesium"
+      ],
+      "symptom_evidence": {
+        "heartburn": 0
+      },
+      "label_id": "5d2e31f7-3e0b-ece1-e063-6394a90a5394",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration"
+        ],
+        "warnings": [
+          "warnings",
+          "do_not_use",
+          "ask_doctor",
+          "ask_doctor_or_pharmacist",
+          "stop_use",
+          "pregnancy_or_breast_feeding"
+        ],
+        "do_not_use": [
+          "do_not_use"
+        ],
+        "ask_professional": [
+          "ask_doctor",
+          "ask_doctor_or_pharmacist"
+        ],
+        "interactions": [
+          "ask_doctor_or_pharmacist",
+          "do_not_use",
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "nexium-24hr-20",
+      "name": "Nexium 24HR",
+      "group": "digestive",
+      "form": "delayed-release tablet",
+      "strength": "20 mg/tablet as esomeprazole",
+      "aliases": [
+        "Nexium 24HR"
+      ],
+      "ingredient_ids": [
+        "esomeprazole-magnesium-trihydrate"
+      ],
+      "symptom_evidence": {
+        "heartburn": 0
+      },
+      "label_id": "9e3651ca-65ce-430f-9036-1f7e42629a79",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration"
+        ],
+        "warnings": [
+          "warnings",
+          "do_not_use",
+          "ask_doctor",
+          "ask_doctor_or_pharmacist",
+          "stop_use",
+          "pregnancy_or_breast_feeding"
+        ],
+        "do_not_use": [
+          "do_not_use"
+        ],
+        "ask_professional": [
+          "ask_doctor",
+          "ask_doctor_or_pharmacist"
+        ],
+        "interactions": [
+          "ask_doctor_or_pharmacist",
+          "do_not_use",
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "tums-regular-500",
+      "name": "Tums Regular Strength",
+      "group": "digestive",
+      "form": "chewable tablet",
+      "strength": "500 mg/tablet",
+      "aliases": [
+        "Tums Regular Strength"
+      ],
+      "ingredient_ids": [
+        "calcium-carbonate"
+      ],
+      "symptom_evidence": {
+        "heartburn": 0
+      },
+      "label_id": "12c98e11-49eb-b55e-e063-6394a90ae122",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration"
+        ],
+        "warnings": [
+          "warnings",
+          "ask_doctor_or_pharmacist"
+        ],
+        "do_not_use": [],
+        "ask_professional": [
+          "ask_doctor_or_pharmacist"
+        ],
+        "interactions": [
+          "ask_doctor_or_pharmacist",
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "pepto-bismol-262",
+      "name": "Pepto Bismol",
+      "group": "digestive",
+      "form": "chewable tablet",
+      "strength": "262 mg/tablet",
+      "aliases": [
+        "Pepto Bismol"
+      ],
+      "ingredient_ids": [
+        "bismuth-subsalicylate"
+      ],
+      "symptom_evidence": {
+        "heartburn": 0,
+        "diarrhea": 0
+      },
+      "label_id": "5d1b7448-abb0-edcc-e063-6394a90a731e",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration"
+        ],
+        "warnings": [
+          "warnings",
+          "do_not_use",
+          "ask_doctor",
+          "ask_doctor_or_pharmacist",
+          "stop_use",
+          "pregnancy_or_breast_feeding"
+        ],
+        "do_not_use": [
+          "do_not_use"
+        ],
+        "ask_professional": [
+          "ask_doctor",
+          "ask_doctor_or_pharmacist"
+        ],
+        "interactions": [
+          "ask_doctor_or_pharmacist",
+          "do_not_use",
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "imodium-ad-2",
+      "name": "Imodium A-D",
+      "group": "digestive",
+      "form": "capsule",
+      "strength": "2 mg/capsule",
+      "aliases": [
+        "Imodium A-D"
+      ],
+      "ingredient_ids": [
+        "loperamide-hydrochloride"
+      ],
+      "symptom_evidence": {
+        "diarrhea": 0
+      },
+      "label_id": "460d0a84-5c0c-b974-e063-6294a90ab761",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration"
+        ],
+        "warnings": [
+          "warnings",
+          "do_not_use",
+          "ask_doctor",
+          "ask_doctor_or_pharmacist",
+          "stop_use",
+          "pregnancy_or_breast_feeding"
+        ],
+        "do_not_use": [
+          "do_not_use"
+        ],
+        "ask_professional": [
+          "ask_doctor",
+          "ask_doctor_or_pharmacist"
+        ],
+        "interactions": [
+          "ask_doctor_or_pharmacist",
+          "do_not_use",
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "miralax-17",
+      "name": "MiraLAX",
+      "group": "digestive",
+      "form": "powder for solution",
+      "strength": "17 g per label measure",
+      "aliases": [
+        "MiraLAX"
+      ],
+      "ingredient_ids": [
+        "polyethylene-glycol-3350"
+      ],
+      "symptom_evidence": {
+        "constipation": 0
+      },
+      "label_id": "51040c1b-71bf-bb83-e063-6294a90aca4e",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration"
+        ],
+        "warnings": [
+          "warnings",
+          "do_not_use",
+          "ask_doctor",
+          "ask_doctor_or_pharmacist",
+          "stop_use",
+          "pregnancy_or_breast_feeding"
+        ],
+        "do_not_use": [
+          "do_not_use"
+        ],
+        "ask_professional": [
+          "ask_doctor",
+          "ask_doctor_or_pharmacist"
+        ],
+        "interactions": [
+          "ask_doctor_or_pharmacist",
+          "do_not_use",
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "dulcolax-peg-17",
+      "name": "Dulcolax",
+      "group": "digestive",
+      "form": "powder for solution",
+      "strength": "17 g per label measure",
+      "aliases": [
+        "Dulcolax"
+      ],
+      "ingredient_ids": [
+        "polyethylene-glycol-3350"
+      ],
+      "symptom_evidence": {
+        "constipation": 0
+      },
+      "label_id": "ac5d744b-7090-4649-97b8-352d61425b09",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration"
+        ],
+        "warnings": [
+          "warnings",
+          "do_not_use",
+          "ask_doctor",
+          "ask_doctor_or_pharmacist",
+          "stop_use",
+          "pregnancy_or_breast_feeding"
+        ],
+        "do_not_use": [
+          "do_not_use"
+        ],
+        "ask_professional": [
+          "ask_doctor",
+          "ask_doctor_or_pharmacist"
+        ],
+        "interactions": [
+          "ask_doctor_or_pharmacist",
+          "do_not_use",
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "senokot-17-2",
+      "name": "Senokot Extra Strength",
+      "group": "digestive",
+      "form": "tablet",
+      "strength": "17.2 mg/tablet",
+      "aliases": [
+        "Senokot"
+      ],
+      "ingredient_ids": [
+        "sennosides"
+      ],
+      "symptom_evidence": {
+        "constipation": 0
+      },
+      "label_id": "ad675a34-6aad-43d0-b91d-7addb9e7cb4d",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration"
+        ],
+        "warnings": [
+          "warnings",
+          "ask_doctor",
+          "stop_use",
+          "pregnancy_or_breast_feeding"
+        ],
+        "do_not_use": [],
+        "ask_professional": [
+          "ask_doctor"
+        ],
+        "interactions": [
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "gas-x-extra-125",
+      "name": "Gas-X Extra Strength",
+      "group": "digestive",
+      "form": "chewable tablet",
+      "strength": "125 mg/tablet",
+      "aliases": [
+        "Gas-X Extra Strength"
+      ],
+      "ingredient_ids": [
+        "simethicone"
+      ],
+      "symptom_evidence": {},
+      "label_id": "13305fe6-fce2-4568-8722-d927e2545baf",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration"
+        ],
+        "warnings": [
+          "warnings"
+        ],
+        "do_not_use": [],
+        "ask_professional": [],
+        "interactions": [
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "cortizone-10-cooling",
+      "name": "Cortizone 10 Cooling Relief",
+      "group": "skin",
+      "form": "topical gel",
+      "strength": "1%",
+      "aliases": [
+        "Cortizone 10",
+        "Cortizone 10 Cooling Relief",
+        "Cortizone 10 Intensive Healing"
+      ],
+      "ingredient_ids": [
+        "hydrocortisone"
+      ],
+      "symptom_evidence": {
+        "insect_bites": 0,
+        "rash": 0,
+        "skin_irritation": 0
+      },
+      "label_id": "815a6a84-6cc3-4373-bfa2-cbeb96324b98",
+      "scope_note": "同一标签覆盖多个 Cortizone 10 变体。仅收录明确列名的 Cooling Relief 变体，共用条款和适用条件原样保留。",
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration"
+        ],
+        "warnings": [
+          "warnings",
+          "do_not_use",
+          "stop_use"
+        ],
+        "do_not_use": [
+          "do_not_use"
+        ],
+        "ask_professional": [],
+        "interactions": [
+          "do_not_use",
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "caladryl-original",
+      "name": "Caladryl",
+      "group": "skin",
+      "form": "topical lotion",
+      "strength": "8% / 1%",
+      "aliases": [
+        "Caladryl"
+      ],
+      "ingredient_ids": [
+        "calamine",
+        "pramoxine-hydrochloride"
+      ],
+      "symptom_evidence": {
+        "insect_bites": 0,
+        "rash": 0,
+        "skin_irritation": 0
+      },
+      "label_id": "24add3ce-a1f0-0b6a-e063-6394a90a77c2",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration"
+        ],
+        "warnings": [
+          "warnings",
+          "ask_doctor",
+          "stop_use"
+        ],
+        "do_not_use": [],
+        "ask_professional": [
+          "ask_doctor"
+        ],
+        "interactions": [
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "ivarest",
+      "name": "Ivarest",
+      "group": "skin",
+      "form": "topical cream",
+      "strength": "14% / 10.5% / 2%",
+      "aliases": [
+        "Ivarest"
+      ],
+      "ingredient_ids": [
+        "calamine",
+        "benzyl-alcohol",
+        "diphenhydramine-hydrochloride"
+      ],
+      "symptom_evidence": {
+        "insect_bites": 0,
+        "skin_irritation": 0
+      },
+      "label_id": "3f9296ee-f86d-4ca4-922d-1b6926de869d",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration"
+        ],
+        "warnings": [
+          "warnings",
+          "do_not_use",
+          "ask_doctor",
+          "stop_use"
+        ],
+        "do_not_use": [
+          "do_not_use"
+        ],
+        "ask_professional": [
+          "ask_doctor"
+        ],
+        "interactions": [
+          "do_not_use",
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "gold-bond-analgesic",
+      "name": "Gold Bond Medicated Anti-Itch",
+      "group": "skin",
+      "form": "topical lotion",
+      "strength": "0.5% / 1%",
+      "aliases": [
+        "Gold Bond Medicated Anti-Itch"
+      ],
+      "ingredient_ids": [
+        "menthol",
+        "pramoxine-hydrochloride"
+      ],
+      "symptom_evidence": {
+        "insect_bites": 0,
+        "skin_irritation": 0
+      },
+      "label_id": "40fadefc-707b-4832-8aa6-00d76ac68cbd",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration"
+        ],
+        "warnings": [
+          "warnings",
+          "stop_use"
+        ],
+        "do_not_use": [],
+        "ask_professional": [],
+        "interactions": [
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "meijer-hydrocortisone-spray",
+      "name": "Meijer Hydrocortisone",
+      "group": "skin",
+      "form": "topical spray",
+      "strength": "1%",
+      "aliases": [
+        "Hydrocortisone"
+      ],
+      "ingredient_ids": [
+        "hydrocortisone"
+      ],
+      "symptom_evidence": {
+        "insect_bites": 0,
+        "rash": 0,
+        "skin_irritation": 0
+      },
+      "label_id": "5f8f3827-227f-c869-e063-6294a90ad29c",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration"
+        ],
+        "warnings": [
+          "warnings",
+          "do_not_use",
+          "stop_use"
+        ],
+        "do_not_use": [
+          "do_not_use"
+        ],
+        "ask_professional": [],
+        "interactions": [
+          "do_not_use",
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "calamine-zinc-lotion",
+      "name": "Calamine",
+      "group": "skin",
+      "form": "topical lotion",
+      "strength": "8% / 8%",
+      "aliases": [
+        "Calamine",
+        "炉甘石洗剂"
+      ],
+      "ingredient_ids": [
+        "calamine",
+        "zinc-oxide"
+      ],
+      "symptom_evidence": {},
+      "label_id": "5b85784d-fcef-31cf-e063-6294a90a42e7",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration"
+        ],
+        "warnings": [
+          "warnings",
+          "stop_use"
+        ],
+        "do_not_use": [],
+        "ask_professional": [],
+        "interactions": [
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "sarna-pramoxine",
+      "name": "Sarna",
+      "group": "skin",
+      "form": "topical lotion",
+      "strength": "1%",
+      "aliases": [
+        "Sarna"
+      ],
+      "ingredient_ids": [
+        "pramoxine-hydrochloride"
+      ],
+      "symptom_evidence": {
+        "insect_bites": 0,
+        "rash": 0,
+        "skin_irritation": 0
+      },
+      "label_id": "48341fc1-10ea-47fa-e063-6394a90abe32",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration"
+        ],
+        "warnings": [
+          "warnings",
+          "do_not_use",
+          "stop_use"
+        ],
+        "do_not_use": [
+          "do_not_use"
+        ],
+        "ask_professional": [],
+        "interactions": [
+          "do_not_use",
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "benadryl-itch-gel",
+      "name": "Benadryl Extra Strength Itch Stopping",
+      "group": "skin",
+      "form": "topical gel",
+      "strength": "2%",
+      "aliases": [
+        "Benadryl",
+        "Benadryl Extra Strength Itch Stopping"
+      ],
+      "ingredient_ids": [
+        "diphenhydramine-hydrochloride"
+      ],
+      "symptom_evidence": {
+        "insect_bites": 0,
+        "rash": 0,
+        "skin_irritation": 0
+      },
+      "label_id": "33854b34-d15c-96fa-e063-6394a90ac610",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration"
+        ],
+        "warnings": [
+          "warnings",
+          "do_not_use",
+          "ask_doctor",
+          "stop_use"
+        ],
+        "do_not_use": [
+          "do_not_use"
+        ],
+        "ask_professional": [
+          "ask_doctor"
+        ],
+        "interactions": [
+          "do_not_use",
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "domeboro",
+      "name": "Domeboro",
+      "group": "skin",
+      "form": "powder for topical solution",
+      "strength": "1347 / 952 mg per packet",
+      "aliases": [
+        "Domeboro"
+      ],
+      "ingredient_ids": [
+        "aluminum-sulfate-tetradecahydrate",
+        "calcium-acetate-monohydrate"
+      ],
+      "symptom_evidence": {
+        "insect_bites": 0,
+        "rash": 0,
+        "skin_irritation": 0
+      },
+      "label_id": "29165706-4e15-97ab-e063-6294a90a6613",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration"
+        ],
+        "warnings": [
+          "warnings",
+          "stop_use"
+        ],
+        "do_not_use": [],
+        "ask_professional": [],
+        "interactions": [
+          "warnings"
+        ]
+      }
+    },
+    {
+      "id": "ivy-dry-super",
+      "name": "Ivy-Dry Super",
+      "group": "skin",
+      "form": "topical liquid",
+      "strength": "10% / 0.5% / 0.25%",
+      "aliases": [
+        "Ivy-Dry Super"
+      ],
+      "ingredient_ids": [
+        "benzyl-alcohol",
+        "camphor",
+        "menthol"
+      ],
+      "symptom_evidence": {
+        "insect_bites": 0,
+        "skin_irritation": 0
+      },
+      "label_id": "615438f4-7824-4367-e053-2a91aa0a7e3c",
+      "scope_note": null,
+      "clauses": {
+        "uses": [
+          "indications_and_usage"
+        ],
+        "ingredients": [
+          "active_ingredient"
+        ],
+        "directions": [
+          "dosage_and_administration"
+        ],
+        "warnings": [
+          "warnings",
+          "do_not_use",
+          "stop_use",
+          "pregnancy_or_breast_feeding"
+        ],
+        "do_not_use": [
+          "do_not_use"
+        ],
+        "ask_professional": [],
+        "interactions": [
+          "do_not_use",
+          "warnings"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "spl_product_data_elements": [
+    "Sarna Pramoxine Hydrochloride SODIUM HYDROXIDE BENZYL ALCOHOL PENTYLENE GLYCOL SACCHARIDE ISOMERATE GLYCERYL MONOSTEARATE PRAMOXINE HYDROCHLORIDE PRAMOXINE ALOE VERA LEAF ETHYLHEXYLGLYCERIN SIMMONDSIA CHINENSIS SEED TOCOPHEROL WATER PEG-100 STEARATE PEG-8 STEARATE SQUALANE CAPRYLYL GLYCOL ISOPROPYL MYRISTATE PALMITIC ACID SODIUM CITRATE CARBOMER HOMOPOLYMER TYPE C CETYL ALCOHOL CITRIC ACID MONOHYDRATE YEAST .BETA.-D-GLUCAN DIMETHICONE STEARIC ACID"
+  ],
+  "active_ingredient": [
+    "Active ingredient Pramoxine Hydrochloride 1%"
+  ],
+  "purpose": [
+    "Purpose External analgesic"
+  ],
+  "indications_and_usage": [
+    "Uses for the temporary relief of pain and itching associated with minor burns, sunburn, minor cuts, scrapes, insect bites, minor skin irritations and rashes due to poison ivy, poison oak, or poison sumac"
+  ],
+  "warnings": [
+    "Warnings For external use only. Do not use in the eyes over large areas of the body for prolonged periods When using this product avoid contact with eyes if condition worsens, or if symptoms persist for more than 7 days or clear up and occur again within a few days, discontinue use of this product and consult a doctor. Stop use and ask a doctor if redness, irritation, swelling, or pain persists or increases. Keep out of reach of children. If swallowed, get medical help or contact a Poison Control Center right away."
+  ],
+  "do_not_use": [
+    "Do not use in the eyes over large areas of the body for prolonged periods"
+  ],
+  "when_using": [
+    "When using this product avoid contact with eyes if condition worsens, or if symptoms persist for more than 7 days or clear up and occur again within a few days, discontinue use of this product and consult a doctor."
+  ],
+  "stop_use": [
+    "Stop use and ask a doctor if redness, irritation, swelling, or pain persists or increases."
+  ],
+  "keep_out_of_reach_of_children": [
+    "Keep out of reach of children. If swallowed, get medical help or contact a Poison Control Center right away."
+  ],
+  "dosage_and_administration": [
+    "Directions To open, hold cap and turn pump clockwise. Adults and children 2 years of age and older: Apply to affected area not more than 3 to 4 times daily. Children under 2 years of age: do not use, consult a doctor."
+  ],
+  "storage_and_handling": [
+    "Other information store at 20°–25°C (68°–77°F) [see USP Controlled Room Temperature]"
+  ],
+  "inactive_ingredient": [
+    "Inactive ingredients Aloe Barbadensis Leaf Juice, Benzyl Alcohol, Beta-Glucan, C12-18 Alkanoyl Glycerin/Sebacic Acid Copolymer, Caprylyl Glycol, Carbomer, Cetyl Alcohol, Citric Acid, Dimethicone, Ethylhexylglycerin, Glyceryl Stearate, Isopropyl Myristate, Palmitic Acid, PEG-100 Stearate, PEG-8 Stearate, Pentylene Glycol, Saccharide Isomerate, Simmondsia Chinensis (Jojoba) Seed Oil, Sodium Citrate, Sodium Hydroxide, Squalane, Stearic Acid, Tocopherol, Water"
+  ],
+  "package_label_principal_display_panel": [
+    "Sarna Sensitive Principal Display Panel #1 DERMATOLOGIST RECOMMENDED TOPICAL ANTI-ITCH BRAND Sarna Pramoxine Hydrochloride 1% External Analgesic Lotion Steroid Free SENSITIVE ANTI-ITCH LOTION Eases itch associated with minor skin irritations Soothes and conditions with Aloe, Squalene, and Jojoba Oil Hypoallergenic NET WT. 7.5fl oz (222 ml) P12305.01 sensitive fr label"
+  ],
+  "set_id": "19b0ce1b-e147-01a1-e063-6394a90af808",
+  "id": "48341fc1-10ea-47fa-e063-6394a90abe32",
+  "effective_time": "20260112",
+  "version": "5",
+  "openfda": {
+    "application_number": [
+      "M017"
+    ],
+    "brand_name": [
+      "Sarna"
+    ],
+    "generic_name": [
+      "PRAMOXINE HYDROCHLORIDE"
+    ],
+    "manufacturer_name": [
+      "Crown Laboratories"
+    ],
+    "product_ndc": [
+      "0316-0230"
+    ],
+    "product_type": [
+      "HUMAN OTC DRUG"
+    ],
+    "route": [
+      "TOPICAL"
+    ],
+    "substance_name": [
+      "PRAMOXINE HYDROCHLORIDE"
+    ],
+    "rxcui": [
+      "1246075"
+    ],
+    "spl_id": [
+      "48341fc1-10ea-47fa-e063-6394a90abe32"
+    ],
+    "spl_set_id": [
+      "19b0ce1b-e147-01a1-e063-6394a90af808"
+    ],
+    "package_ndc": [
+      "0316-0230-57",
+      "0316-0230-12",
+      "0316-0230-25"
+    ],
+    "is_original_packager": [
+      true
+    ],
+    "unii": [
+      "88AYB867L5"
+    ]
+  }
+}
